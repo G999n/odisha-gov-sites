@@ -1,0 +1,298 @@
+<!-- Gov Header Bar -->
+    <div class="gov-bar">
+        <div class="gov-bar-inner">
+            <div class="gov-bar-left">
+                <span>Government of Odisha | OSDMA</span>
+            </div>
+            <div class="gov-bar-right">
+                <a href="#main" title="Skip to Content">Skip to Content</a>
+                <a href="#" title="Screen Reader Access">Screen Reader</a>
+                <div class="font-size-controls">
+                    <button title="Decrease font size">A-</button>
+                    <button title="Default font size">A</button>
+                    <button title="Increase font size">A+</button>
+                </div>
+                <a href="#">English</a>
+                <a href="#">Odia</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">&#9888;</div>
+                <div class="nav-title">
+                    <h1>OSDMA Disaster Dashboard</h1>
+                    <p>Odisha State Disaster Management Authority</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/disaster" class="active">Home</a></li>
+                <li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li>
+                <li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li>
+                <li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li>
+                <li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li>
+                <li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li>
+                <li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Alert Banner -->
+    <div class="alert-banner">
+        <span class="status-dot"></span>
+        Current Status: <strong>ADVISORY</strong> &mdash; IMD has issued a low-pressure area advisory over Bay of Bengal. Stay updated.
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="main">
+        <h2>Protecting <span class="highlight">4.5 Crore Odishans</span></h2>
+        <p>Real-time disaster monitoring, early warning systems, and coordinated relief operations to safeguard every citizen of Odisha.</p>
+        <div class="quick-stats">
+            <div class="quick-stat">
+                <h3>15+</h3>
+                <span>Cyclones Survived</span>
+            </div>
+            <div class="quick-stat">
+                <h3>879</h3>
+                <span>Shelters Statewide</span>
+            </div>
+            <div class="quick-stat">
+                <h3>2.5L+</h3>
+                <span>Trained Volunteers</span>
+            </div>
+            <div class="quick-stat">
+                <h3>30</h3>
+                <span>Districts Covered</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather Overview -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Current Weather &mdash; Bhubaneswar</h2>
+            <p>Live meteorological data from IMD Bhubaneswar station</p>
+            <div class="bar"></div>
+        </div>
+        <div class="weather-grid">
+            <div class="weather-card">
+                <div class="icon">&#9728;&#65039;</div>
+                <div class="value">32&#176;C</div>
+                <div class="label">Temperature</div>
+            </div>
+            <div class="weather-card">
+                <div class="icon">&#128167;</div>
+                <div class="value">78%</div>
+                <div class="label">Humidity</div>
+            </div>
+            <div class="weather-card">
+                <div class="icon">&#127788;&#65039;</div>
+                <div class="value">18 km/h</div>
+                <div class="label">Wind Speed</div>
+            </div>
+            <div class="weather-card">
+                <div class="icon">&#127783;&#65039;</div>
+                <div class="value">2.4 mm</div>
+                <div class="label">Rainfall (24hr)</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Alerts -->
+    <section>
+        <div class="section-title">
+            <h2>Recent Alerts</h2>
+            <p>Latest advisories and warnings from OSDMA control room</p>
+            <div class="bar"></div>
+        </div>
+        <div class="alerts-list">
+            <div class="alert-item">
+                <div class="date">04 Apr 2026</div>
+                <span class="severity severity-yellow">Advisory</span>
+                <div class="desc">Low-pressure area forming over central Bay of Bengal. Fishermen advised not to venture into deep sea.</div>
+            </div>
+            <div class="alert-item">
+                <div class="date">03 Apr 2026</div>
+                <span class="severity severity-green">Normal</span>
+                <div class="desc">All river levels within normal limits across Odisha. No flood warning in effect.</div>
+            </div>
+            <div class="alert-item">
+                <div class="date">01 Apr 2026</div>
+                <span class="severity severity-orange">Warning</span>
+                <div class="desc">Heavy rainfall forecast for Ganjam and Gajapati districts. ODRAF teams placed on standby.</div>
+            </div>
+            <div class="alert-item">
+                <div class="date">29 Mar 2026</div>
+                <span class="severity severity-yellow">Advisory</span>
+                <div class="desc">Thunderstorm with lightning likely over 8 districts in next 48 hours. Residents advised to stay indoors.</div>
+            </div>
+            <div class="alert-item">
+                <div class="date">27 Mar 2026</div>
+                <span class="severity severity-red">Emergency</span>
+                <div class="desc">Flash flood warning for Rayagada district. Immediate evacuation ordered for low-lying areas along Nagavali river.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Quick Actions</h2>
+            <p>Access critical disaster management resources</p>
+            <div class="bar"></div>
+        </div>
+        <div class="action-grid">
+            <a routerLink="/samples/disaster-dashboard" class="action-card">
+                <div class="action-icon orange">&#128202;</div>
+                <div>
+                    <h3>Live Dashboard</h3>
+                    <p>Real-time status of alerts, shelters, river levels, and relief operations across all 30 districts.</p>
+                </div>
+            </a>
+            <a routerLink="/samples/disaster-cyclone" class="action-card">
+                <div class="action-icon blue">&#127744;</div>
+                <div>
+                    <h3>Cyclone Tracker</h3>
+                    <p>Track active cyclonic systems in Bay of Bengal with IMD-sourced position and intensity data.</p>
+                </div>
+            </a>
+            <a routerLink="/samples/disaster-shelters" class="action-card">
+                <div class="action-icon green">&#127969;</div>
+                <div>
+                    <h3>Find Nearest Shelter</h3>
+                    <p>Locate the closest multipurpose cyclone shelter or flood shelter with capacity and directions.</p>
+                </div>
+            </a>
+            <a routerLink="/samples/disaster-contact" class="action-card">
+                <div class="action-icon red">&#128222;</div>
+                <div>
+                    <h3>Emergency Helplines</h3>
+                    <p>OSDMA control room, NDRF, ODRAF, police, fire, and district EOC contact numbers.</p>
+                </div>
+            </a>
+            <a routerLink="/samples/disaster-contact" fragment="report" class="action-card">
+                <div class="action-icon orange">&#128227;</div>
+                <div>
+                    <h3>Report Damage</h3>
+                    <p>Report disaster damage in your area with location, type, and photos for rapid response.</p>
+                </div>
+            </a>
+            <a routerLink="/samples/disaster-preparedness" class="action-card">
+                <div class="action-icon blue">&#128230;</div>
+                <div>
+                    <h3>Download Emergency Kit</h3>
+                    <p>Get printable emergency checklists, family preparedness plans, and first aid guides.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Quick Overview Map -->
+    <section style="padding:60px 24px;">
+        <div class="section-title">
+            <h2>Odisha Disaster Overview Map</h2>
+            <p>Current alert status across districts</p>
+            <div class="bar"></div>
+        </div>
+        <div id="overview-map" style="max-width:1100px;margin:0 auto;height:400px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.1);z-index:1;"></div>
+    </section>
+
+    
+    
+    
+
+    <!-- Disaster History -->
+    <section>
+        <div class="section-title">
+            <h2>Odisha's Disaster History</h2>
+            <p>Lessons learned from nature's fury &mdash; resilience built through experience</p>
+            <div class="bar"></div>
+        </div>
+        <div class="history-grid">
+            <div class="history-card">
+                <div class="year">1999</div>
+                <h3>Super Cyclone</h3>
+                <p>The deadliest cyclone in India's history struck Odisha with 260 km/h winds, claiming nearly 10,000 lives and reshaping India's disaster management framework.</p>
+            </div>
+            <div class="history-card">
+                <div class="year">2019</div>
+                <h3>Cyclone Fani</h3>
+                <p>Extremely severe cyclonic storm with 175 km/h winds. OSDMA evacuated 1.2 million people in 48 hours &mdash; resulting in fewer than 90 casualties.</p>
+            </div>
+            <div class="history-card">
+                <div class="year">2020</div>
+                <h3>Cyclone Amphan</h3>
+                <p>Super cyclone with 185 km/h winds grazed Odisha coast. Pre-positioned NDRF teams and early evacuation minimized loss of life.</p>
+            </div>
+            <div class="history-card">
+                <div class="year">2021</div>
+                <h3>Cyclone Yaas</h3>
+                <p>Very severe cyclone with 140 km/h winds made landfall in Balasore. Over 6.5 lakh people were evacuated to safe shelters within 24 hours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Numbers Strip -->
+    <div class="emergency-strip">
+        <h2>Emergency Helplines &mdash; Available 24x7</h2>
+        <div class="emergency-numbers">
+            <div class="emergency-num">
+                <div class="num">0674-2534177</div>
+                <div class="label">OSDMA Control Room</div>
+            </div>
+            <div class="emergency-num">
+                <div class="num">112</div>
+                <div class="label">Emergency Services</div>
+            </div>
+            <div class="emergency-num">
+                <div class="num">1077</div>
+                <div class="label">Flood / Disaster</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <h4>OSDMA Disaster Dashboard</h4>
+                <p>A real-time disaster monitoring and early warning platform developed for the Odisha State Disaster Management Authority to coordinate relief operations and protect citizens across all 30 districts.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/disaster">Home</a></li>
+                    <li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li>
+                    <li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li>
+                    <li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Resources</h4>
+                <ul>
+                    <li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li>
+                    <li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li>
+                    <li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li>
+                    <li><a routerLink="/">Back to Portfolio</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact OSDMA</h4>
+                <ul>
+                    <li>Rajiv Bhawan, Unit-V</li>
+                    <li>Bhubaneswar, Odisha</li>
+                    <li>0674-2534177</li>
+                    <li>osdma@odisha.gov.in</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 OSDMA, Government of Odisha. Designed &amp; Developed by DigiOdisha Solutions.
+        </div>
+    </footer>
+
+
+

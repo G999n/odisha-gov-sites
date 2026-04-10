@@ -1,0 +1,243 @@
+<div class="gov-bar">
+        <div class="gov-bar-inner">
+            <div class="gov-bar-left"><span>Government of Odisha | OSDMA</span></div>
+            <div class="gov-bar-right">
+                <a href="#main">Skip to Content</a><a href="#">Screen Reader</a>
+                <div class="font-size-controls"><button>A-</button><button>A</button><button>A+</button></div>
+                <a href="#">English</a><a href="#">Odia</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">&#9888;</div>
+                <div class="nav-title"><h1>OSDMA Disaster Dashboard</h1><p>Odisha State Disaster Management Authority</p></div>
+            </div>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/disaster">Home</a></li>
+                <li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li>
+                <li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li>
+                <li><a routerLink="/samples/disaster-floods" class="active">Flood Alerts</a></li>
+                <li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li>
+                <li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li>
+                <li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header" id="main">
+        <h2>Flood Monitoring &amp; Alerts</h2>
+        <p>River-wise flood status and affected area tracking across Odisha</p>
+    </div>
+
+    <!-- Flood Situation Summary -->
+    <section>
+        <div class="summary-box">
+            <h3>Current Flood Situation Summary</h3>
+            <p>Moderate flood conditions prevail in parts of southern Odisha due to heavy rainfall in Ganjam and Gajapati districts. The Rushikulya river at Purushottampur is flowing above warning level. Three blocks in Ganjam district have reported waterlogging. ODRAF and fire service teams are deployed for rescue operations. Hirakud Dam outflow has been increased to 98,200 cusecs as a precautionary measure.</p>
+        </div>
+
+        <div class="section-title">
+            <h2>River-wise Flood Status</h2>
+            <p>Real-time water level data from CWC monitoring stations</p>
+            <div class="bar"></div>
+        </div>
+        <div class="river-grid">
+            <div class="river-card">
+                <h3>Mahanadi</h3>
+                <div class="station">Monitoring Station: Naraj</div>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">26.80 m</span></div>
+                <div class="river-stat"><span class="lbl">Warning Level</span><span class="val">26.41 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">28.12 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-rising">&#9650; Rising</span></div>
+                <div class="level-bar"><div class="level-fill level-warn" style="width:78%;"></div></div>
+                <div class="river-badge"><span class="badge badge-yellow">Warning</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Brahmani</h3>
+                <div class="station">Monitoring Station: Jenapur</div>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">19.40 m</span></div>
+                <div class="river-stat"><span class="lbl">Warning Level</span><span class="val">21.50 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">22.56 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-stable">&#9654; Stable</span></div>
+                <div class="level-bar"><div class="level-fill level-safe" style="width:55%;"></div></div>
+                <div class="river-badge"><span class="badge badge-green">Normal</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Baitarani</h3>
+                <div class="station">Monitoring Station: Akhuapada</div>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">16.20 m</span></div>
+                <div class="river-stat"><span class="lbl">Warning Level</span><span class="val">16.06 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">17.83 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-rising">&#9650; Rising</span></div>
+                <div class="level-bar"><div class="level-fill level-warn" style="width:72%;"></div></div>
+                <div class="river-badge"><span class="badge badge-orange">Above Warning</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Subarnarekha</h3>
+                <div class="station">Monitoring Station: Rajghat</div>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">10.10 m</span></div>
+                <div class="river-stat"><span class="lbl">Warning Level</span><span class="val">12.80 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">14.30 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-falling">&#9660; Falling</span></div>
+                <div class="level-bar"><div class="level-fill level-safe" style="width:40%;"></div></div>
+                <div class="river-badge"><span class="badge badge-green">Normal</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Rushikulya</h3>
+                <div class="station">Monitoring Station: Purushottampur</div>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">8.90 m</span></div>
+                <div class="river-stat"><span class="lbl">Warning Level</span><span class="val">7.60 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">9.50 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-rising">&#9650; Rising</span></div>
+                <div class="level-bar"><div class="level-fill level-danger" style="width:88%;"></div></div>
+                <div class="river-badge"><span class="badge badge-red">Near Danger</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Budhabalanga</h3>
+                <div class="station">Monitoring Station: Berhampore</div>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">5.20 m</span></div>
+                <div class="river-stat"><span class="lbl">Warning Level</span><span class="val">8.40 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">10.20 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-stable">&#9654; Stable</span></div>
+                <div class="level-bar"><div class="level-fill level-safe" style="width:30%;"></div></div>
+                <div class="river-badge"><span class="badge badge-green">Normal</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affected Areas -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Affected Areas</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr><th>Block</th><th>District</th><th>Villages Affected</th><th>Population Affected</th><th>Relief Camps</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Chhatrapur</td><td>Ganjam</td><td>28</td><td>4,200</td><td>3</td></tr>
+                    <tr><td>Rangeilunda</td><td>Ganjam</td><td>35</td><td>5,800</td><td>4</td></tr>
+                    <tr><td>Purushottampur</td><td>Ganjam</td><td>22</td><td>3,100</td><td>2</td></tr>
+                    <tr><td>Ganjam Block</td><td>Ganjam</td><td>18</td><td>2,400</td><td>2</td></tr>
+                    <tr><td>Mohana</td><td>Gajapati</td><td>14</td><td>1,800</td><td>1</td></tr>
+                    <tr><td>Kaptipada</td><td>Mayurbhanj</td><td>8</td><td>950</td><td>1</td></tr>
+                    <tr><td>Jaleswar</td><td>Balasore</td><td>12</td><td>1,600</td><td>2</td></tr>
+                    <tr><td>Sadar</td><td>Balasore</td><td>16</td><td>2,200</td><td>2</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Flood History -->
+    <section>
+        <div class="section-title">
+            <h2>Major Floods in Odisha</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="year">2020</div>
+                <h4>Mahanadi Basin Floods</h4>
+                <p>Unprecedented flooding due to heavy rainfall and release from Hirakud Dam. Over 20 lakh people affected across 20 districts.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="year">2011</div>
+                <h4>Devastating Floods</h4>
+                <p>Severe flooding in Mahanadi, Brahmani, and Baitarani river systems affecting 19 districts and displacing 40 lakh people.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="year">2008</div>
+                <h4>Mahanadi Flood</h4>
+                <p>Major floods triggered by heavy rainfall in upper catchment. Hirakud Dam released record volumes affecting downstream areas.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="year">2003</div>
+                <h4>Multi-river Floods</h4>
+                <p>Simultaneous flooding in multiple river systems. 14 districts affected with massive crop damage.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="year">2001</div>
+                <h4>Orissa Super Flood</h4>
+                <p>Considered one of the worst floods in Odisha's history. Brahmani and Baitarani rivers breached danger levels across all stations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dos and Don'ts -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Dos and Don'ts During Floods</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="dos-grid">
+            <div class="dos-card">
+                <h3 class="do-title">Do's</h3>
+                <ul class="do-list">
+                    <li>Move to higher ground immediately when warned</li>
+                    <li>Store drinking water in clean containers</li>
+                    <li>Keep important documents in waterproof bags</li>
+                    <li>Listen to radio/TV for official updates</li>
+                    <li>Follow evacuation orders from authorities</li>
+                    <li>Keep emergency kit and first aid ready</li>
+                    <li>Help elderly and disabled neighbours evacuate</li>
+                    <li>Boil water before drinking after floods recede</li>
+                </ul>
+            </div>
+            <div class="dos-card">
+                <h3 class="dont-title">Don'ts</h3>
+                <ul class="dont-list">
+                    <li>Do not walk through flowing flood water</li>
+                    <li>Do not drive through flooded roads</li>
+                    <li>Do not touch electrical equipment if wet</li>
+                    <li>Do not eat food contaminated by flood water</li>
+                    <li>Do not ignore official warnings and advisories</li>
+                    <li>Do not spread rumours or unverified information</li>
+                    <li>Do not go near river banks or breach areas</li>
+                    <li>Do not use flood water for cooking or bathing</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- River Monitoring Map -->
+    <section style="padding:60px 24px;">
+        <div class="section-title">
+            <h2>River Monitoring Stations Map</h2>
+            <p style="color:var(--text-light);font-size:0.9rem;">Real-time water levels at key monitoring stations across Odisha</p>
+            <div class="bar"></div>
+        </div>
+        <div id="flood-map" style="max-width:1100px;margin:0 auto;height:450px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.1);z-index:1;"></div>
+    </section>
+
+    
+    
+    
+
+    <!-- Helpline Strip -->
+    <div class="helpline-strip">
+        <h3>Flood Emergency Helplines</h3>
+        <div class="helpline-nums">
+            <div><span>1077</span><span class="lbl">Flood Helpline</span></div>
+            <div><span>112</span><span class="lbl">Emergency</span></div>
+            <div><span>0674-2534177</span><span class="lbl">OSDMA</span></div>
+            <div><span>100</span><span class="lbl">Police</span></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div><h4>OSDMA Disaster Dashboard</h4><p>A real-time disaster monitoring and early warning platform developed for the Odisha State Disaster Management Authority.</p></div>
+            <div><h4>Quick Links</h4><ul><li><a routerLink="/samples/disaster">Home</a></li><li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li><li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li><li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li></ul></div>
+            <div><h4>Resources</h4><ul><li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li><li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li><li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li><li><a routerLink="/">Back to Portfolio</a></li></ul></div>
+            <div><h4>Contact OSDMA</h4><ul><li>Rajiv Bhawan, Unit-V</li><li>Bhubaneswar, Odisha</li><li>0674-2534177</li><li>osdma@odisha.gov.in</li></ul></div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 OSDMA, Government of Odisha. Designed &amp; Developed by DigiOdisha Solutions.</div>
+    </footer>
+
+
+

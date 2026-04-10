@@ -1,0 +1,322 @@
+<div class="gov-bar">
+        <div class="gov-bar-inner">
+            <div class="gov-bar-left"><span>Government of Odisha | OSDMA</span></div>
+            <div class="gov-bar-right">
+                <a href="#main">Skip to Content</a>
+                <a href="#">Screen Reader</a>
+                <div class="font-size-controls"><button>A-</button><button>A</button><button>A+</button></div>
+                <a href="#">English</a><a href="#">Odia</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">&#9888;</div>
+                <div class="nav-title">
+                    <h1>OSDMA Disaster Dashboard</h1>
+                    <p>Odisha State Disaster Management Authority</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/disaster">Home</a></li>
+                <li><a routerLink="/samples/disaster-dashboard" class="active">Live Dashboard</a></li>
+                <li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li>
+                <li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li>
+                <li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li>
+                <li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li>
+                <li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header" id="main">
+        <h2>Live Disaster Dashboard</h2>
+        <p>Centralized monitoring of all disaster parameters across Odisha</p>
+    </div>
+
+    <div class="last-updated">
+        Last Updated: <strong>04 April 2026, 14:30 IST</strong> &nbsp;|&nbsp; Data Source: OSDMA Control Room, IMD Bhubaneswar, CWC
+    </div>
+
+    <!-- Status Cards -->
+    <section>
+        <div class="status-grid">
+            <div class="status-card red-border">
+                <div class="num">3</div>
+                <div class="label">Active Alerts</div>
+            </div>
+            <div class="status-card">
+                <div class="num">5</div>
+                <div class="label">Districts Affected</div>
+            </div>
+            <div class="status-card green-border">
+                <div class="num">234</div>
+                <div class="label">Shelters Open</div>
+            </div>
+            <div class="status-card blue-border">
+                <div class="num">12,450</div>
+                <div class="label">People Evacuated</div>
+            </div>
+            <div class="status-card">
+                <div class="num">47</div>
+                <div class="label">Relief Teams Deployed</div>
+            </div>
+            <div class="status-card blue-border">
+                <div class="num">8</div>
+                <div class="label">NDRF Teams</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- District-wise Status -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>District-wise Status</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>District</th>
+                        <th>Alert Level</th>
+                        <th>Rainfall (mm)</th>
+                        <th>River Level</th>
+                        <th>Shelters Open</th>
+                        <th>Population Affected</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Puri</td>
+                        <td><span class="badge badge-orange">Orange</span></td>
+                        <td>84.2</td>
+                        <td>Above Normal</td>
+                        <td>32</td>
+                        <td>4,200</td>
+                    </tr>
+                    <tr>
+                        <td>Ganjam</td>
+                        <td><span class="badge badge-red">Red</span></td>
+                        <td>126.8</td>
+                        <td>Danger Level</td>
+                        <td>48</td>
+                        <td>8,900</td>
+                    </tr>
+                    <tr>
+                        <td>Khurda</td>
+                        <td><span class="badge badge-yellow">Yellow</span></td>
+                        <td>52.4</td>
+                        <td>Normal</td>
+                        <td>18</td>
+                        <td>1,200</td>
+                    </tr>
+                    <tr>
+                        <td>Jagatsinghpur</td>
+                        <td><span class="badge badge-orange">Orange</span></td>
+                        <td>91.6</td>
+                        <td>Warning Level</td>
+                        <td>28</td>
+                        <td>3,800</td>
+                    </tr>
+                    <tr>
+                        <td>Kendrapara</td>
+                        <td><span class="badge badge-yellow">Yellow</span></td>
+                        <td>64.0</td>
+                        <td>Above Normal</td>
+                        <td>22</td>
+                        <td>2,100</td>
+                    </tr>
+                    <tr>
+                        <td>Balasore</td>
+                        <td><span class="badge badge-orange">Orange</span></td>
+                        <td>78.5</td>
+                        <td>Warning Level</td>
+                        <td>35</td>
+                        <td>5,600</td>
+                    </tr>
+                    <tr>
+                        <td>Bhadrak</td>
+                        <td><span class="badge badge-yellow">Yellow</span></td>
+                        <td>55.3</td>
+                        <td>Above Normal</td>
+                        <td>20</td>
+                        <td>1,800</td>
+                    </tr>
+                    <tr>
+                        <td>Cuttack</td>
+                        <td><span class="badge badge-green">Green</span></td>
+                        <td>32.1</td>
+                        <td>Normal</td>
+                        <td>12</td>
+                        <td>0</td>
+                    </tr>
+                    <tr>
+                        <td>Mayurbhanj</td>
+                        <td><span class="badge badge-green">Green</span></td>
+                        <td>28.7</td>
+                        <td>Normal</td>
+                        <td>8</td>
+                        <td>0</td>
+                    </tr>
+                    <tr>
+                        <td>Jajpur</td>
+                        <td><span class="badge badge-yellow">Yellow</span></td>
+                        <td>48.9</td>
+                        <td>Above Normal</td>
+                        <td>11</td>
+                        <td>850</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- River Monitoring -->
+    <section>
+        <div class="section-title">
+            <h2>River Monitoring</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="river-grid">
+            <div class="river-card">
+                <h3>Mahanadi</h3>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">26.8 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">28.12 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-rising">&#9650; Rising</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Brahmani</h3>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">19.4 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">22.56 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-stable">&#9654; Stable</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Baitarani</h3>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">16.2 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">17.83 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-rising">&#9650; Rising</span></div>
+            </div>
+            <div class="river-card">
+                <h3>Subarnarekha</h3>
+                <div class="river-stat"><span class="lbl">Current Level</span><span class="val">10.1 m</span></div>
+                <div class="river-stat"><span class="lbl">Danger Level</span><span class="val">14.30 m</span></div>
+                <div class="river-stat"><span class="lbl">Trend</span><span class="val trend-falling">&#9660; Falling</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dam Status -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Dam Status</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dam</th>
+                        <th>Current Storage (%)</th>
+                        <th>Inflow (cusecs)</th>
+                        <th>Outflow (cusecs)</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hirakud</td>
+                        <td>
+                            <div style="background:#e2e8f0;border-radius:8px;height:18px;width:120px;position:relative;">
+                                <div style="background:var(--accent);border-radius:8px;height:18px;width:72%;"></div>
+                                <span style="position:absolute;left:50%;top:0;transform:translateX(-50%);font-size:0.72rem;font-weight:600;color:#fff;line-height:18px;">72%</span>
+                            </div>
+                        </td>
+                        <td>1,24,500</td>
+                        <td>98,200</td>
+                        <td><span class="badge badge-yellow">Monitoring</span></td>
+                    </tr>
+                    <tr>
+                        <td>Rengali</td>
+                        <td>
+                            <div style="background:#e2e8f0;border-radius:8px;height:18px;width:120px;position:relative;">
+                                <div style="background:var(--green);border-radius:8px;height:18px;width:58%;"></div>
+                                <span style="position:absolute;left:50%;top:0;transform:translateX(-50%);font-size:0.72rem;font-weight:600;color:#fff;line-height:18px;">58%</span>
+                            </div>
+                        </td>
+                        <td>45,800</td>
+                        <td>42,100</td>
+                        <td><span class="badge badge-green">Normal</span></td>
+                    </tr>
+                    <tr>
+                        <td>Indravati</td>
+                        <td>
+                            <div style="background:#e2e8f0;border-radius:8px;height:18px;width:120px;position:relative;">
+                                <div style="background:var(--green);border-radius:8px;height:18px;width:45%;"></div>
+                                <span style="position:absolute;left:50%;top:0;transform:translateX(-50%);font-size:0.72rem;font-weight:600;color:#2d3748;line-height:18px;">45%</span>
+                            </div>
+                        </td>
+                        <td>22,300</td>
+                        <td>21,800</td>
+                        <td><span class="badge badge-green">Normal</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Live GIS Map -->
+    <section>
+        <div class="section-title">
+            <h2>Real-time GIS Dashboard</h2>
+            <p style="color:var(--text-light);font-size:0.9rem;">District-wise alert status, river stations, shelters, and relief team positions</p>
+            <div class="bar"></div>
+        </div>
+        <div id="gis-map"></div>
+    </section>
+
+    
+    
+    
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <h4>OSDMA Disaster Dashboard</h4>
+                <p>A real-time disaster monitoring and early warning platform developed for the Odisha State Disaster Management Authority.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/disaster">Home</a></li>
+                    <li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li>
+                    <li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li>
+                    <li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Resources</h4>
+                <ul>
+                    <li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li>
+                    <li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li>
+                    <li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li>
+                    <li><a routerLink="/">Back to Portfolio</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact OSDMA</h4>
+                <ul>
+                    <li>Rajiv Bhawan, Unit-V</li>
+                    <li>Bhubaneswar, Odisha</li>
+                    <li>0674-2534177</li>
+                    <li>osdma@odisha.gov.in</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 OSDMA, Government of Odisha. Designed &amp; Developed by DigiOdisha Solutions.</div>
+    </footer>
+
+
+

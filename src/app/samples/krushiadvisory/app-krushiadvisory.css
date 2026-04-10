@@ -1,0 +1,87 @@
+:host { --primary: #276749; --primary-dark: #1a4731; --accent: #38a169; --gold: #d69e2e; --brown: #744210; --bg: #f0fff4; --white: #ffffff; --text: #2d3748; --text-light: #718096; --border: #c6f6d5; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); line-height: 1.6; background: var(--bg); }
+        .gov-bar { background: var(--primary-dark); color: var(--white); padding: 8px 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; flex-wrap: wrap; gap: 8px; }
+        .gov-bar-right { display: flex; gap: 10px; }
+        .gov-bar-right button { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: var(--white); padding: 2px 10px; border-radius: 3px; cursor: pointer; font-size: 0.8rem; }
+        .navbar { background: var(--white); box-shadow: 0 2px 12px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+        .nav-inner { max-width: 1200px; margin: auto; display: flex; align-items: center; justify-content: space-between; padding: 10px 24px; }
+        .nav-brand { display: flex; align-items: center; gap: 12px; }
+        .nav-emblem { width: 44px; height: 44px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-weight: 800; font-size: 1.1rem; }
+        .nav-brand-text h1 { font-size: 1.25rem; color: var(--primary); line-height: 1.2; }
+        .nav-brand-text p { font-size: 0.72rem; color: var(--text-light); }
+        .nav-links { display: flex; gap: 6px; list-style: none; flex-wrap: wrap; }
+        .nav-links a { text-decoration: none; color: var(--text); font-size: 0.88rem; font-weight: 500; padding: 8px 12px; border-radius: 6px; transition: all 0.2s; }
+        .nav-links a:hover, .nav-links a.active { background: var(--accent); color: var(--white); }
+        .mobile-menu { display: none; background: none; border: 2px solid var(--primary); color: var(--primary); padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 1.1rem; }
+
+        .page-header { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: var(--white); padding: 40px 24px; text-align: center; }
+        .page-header h2 { font-size: 2rem; margin-bottom: 8px; }
+        .page-header p { opacity: 0.9; max-width: 600px; margin: auto; }
+
+        section { padding: 50px 24px; }
+        .container { max-width: 1200px; margin: auto; }
+        .section-title { text-align: center; margin-bottom: 36px; }
+        .section-title h2 { font-size: 1.8rem; color: var(--primary); margin-bottom: 8px; }
+        .section-title .bar { width: 50px; height: 4px; background: var(--accent); margin: 12px auto 0; border-radius: 2px; }
+
+        /* Season Selector */
+        .season-selector { display: flex; justify-content: center; gap: 12px; margin-bottom: 36px; flex-wrap: wrap; }
+        .season-btn { padding: 10px 28px; border: 2px solid var(--accent); background: var(--white); color: var(--primary); border-radius: 30px; cursor: pointer; font-weight: 600; font-size: 0.95rem; transition: all 0.2s; }
+        .season-btn.active, .season-btn:hover { background: var(--accent); color: var(--white); }
+
+        /* Crop Cards */
+        .crop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+        .crop-card { background: var(--white); border-radius: 12px; padding: 24px; box-shadow: 0 3px 12px rgba(0,0,0,0.06); border-top: 4px solid var(--accent); }
+        .crop-card h3 { color: var(--primary); font-size: 1.15rem; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+        .crop-card .stage { display: inline-block; background: #c6f6d5; color: var(--primary); padding: 3px 12px; border-radius: 20px; font-size: 0.78rem; font-weight: 600; margin-bottom: 10px; }
+        .crop-card h4 { font-size: 0.88rem; color: var(--primary-dark); margin: 10px 0 4px; }
+        .crop-card p, .crop-card li { font-size: 0.88rem; color: var(--text-light); }
+        .crop-card ul { padding-left: 18px; margin-bottom: 8px; }
+        .crop-card li { margin-bottom: 3px; }
+        .pest-badge { display: inline-block; background: #fed7d7; color: #c53030; padding: 2px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
+        .pest-badge.moderate { background: #fefcbf; color: #975a16; }
+        .pest-badge.low { background: #c6f6d5; color: #276749; }
+
+        /* District Advisory */
+        .district-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; max-width: 1100px; margin: auto; }
+        .district-card { background: var(--white); border-radius: 10px; padding: 22px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid var(--gold); }
+        .district-card h3 { color: var(--primary); font-size: 1.05rem; margin-bottom: 8px; }
+        .district-card p { font-size: 0.88rem; color: var(--text-light); }
+
+        /* Pest Alert */
+        .alert-table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .alert-table th { background: var(--primary); color: var(--white); padding: 12px 16px; text-align: left; font-size: 0.88rem; }
+        .alert-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+        .alert-table tr:hover { background: #f0fff4; }
+        .severity-high { color: #c53030; font-weight: 700; }
+        .severity-moderate { color: #d69e2e; font-weight: 700; }
+        .severity-low { color: #38a169; font-weight: 700; }
+
+        /* Calendar */
+        .calendar-table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .calendar-table th { background: var(--primary); color: var(--white); padding: 10px 14px; text-align: left; font-size: 0.85rem; }
+        .calendar-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); font-size: 0.85rem; vertical-align: top; }
+        .calendar-table tr:nth-child(even) { background: #f0fff4; }
+
+        /* Expert */
+        .expert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; max-width: 1100px; margin: auto; }
+        .expert-card { background: var(--white); border-radius: 10px; padding: 22px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .expert-card h4 { color: var(--primary); margin-bottom: 4px; }
+        .expert-card p { font-size: 0.88rem; color: var(--text-light); }
+
+        .footer { background: var(--primary-dark); color: rgba(255,255,255,0.8); padding: 40px 24px 20px; }
+        .footer-inner { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; }
+        .footer h4 { color: var(--white); margin-bottom: 12px; }
+        .footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+        .footer a:hover { color: var(--white); }
+        .footer ul { list-style: none; }
+        .footer li { margin-bottom: 6px; font-size: 0.9rem; }
+        .footer-bottom { max-width: 1200px; margin: 20px auto 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.15); text-align: center; font-size: 0.82rem; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .alert-table, .calendar-table { font-size: 0.8rem; display: block; overflow-x: auto; }
+        }
+

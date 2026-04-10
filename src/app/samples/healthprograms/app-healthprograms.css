@@ -1,0 +1,73 @@
+:host{--primary:#553c9a;--primary-dark:#3c2a6e;--accent:#805ad5;--green:#276749;--red:#e53e3e;--blue:#2b6cb0;--bg:#faf5ff;--white:#ffffff;--text:#2d3748;--text-light:#718096;--gradient:linear-gradient(135deg,#553c9a 0%,#805ad5 100%);}
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;color:var(--text);line-height:1.6;background:var(--bg);}
+        a{color:var(--primary);text-decoration:none;}
+        .gov-bar{background:var(--primary-dark);color:var(--white);padding:6px 24px;display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;flex-wrap:wrap;gap:8px;}
+        .gov-bar-left{display:flex;align-items:center;gap:12px;}.gov-bar-right{display:flex;align-items:center;gap:10px;}
+        .gov-bar a{color:#e9d8fd;}.gov-bar a:hover{color:var(--white);}
+        .skip-link{background:var(--accent);padding:2px 10px;border-radius:3px;color:var(--white)!important;}
+        .font-controls button{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);color:var(--white);padding:1px 8px;cursor:pointer;border-radius:3px;font-size:0.75rem;}
+        .lang-switch{background:rgba(255,255,255,0.1);padding:2px 10px;border-radius:3px;}
+        .navbar{background:var(--white);box-shadow:0 2px 12px rgba(85,60,154,0.1);position:sticky;top:0;z-index:100;}
+        .nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 24px;}
+        .nav-brand{display:flex;align-items:center;gap:12px;}
+        .nav-emblem{width:44px;height:44px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:800;font-size:1.1rem;}
+        .nav-title h1{font-size:1.2rem;color:var(--primary);line-height:1.2;}.nav-title p{font-size:0.72rem;color:var(--text-light);}
+        .nav-links{display:flex;gap:6px;list-style:none;flex-wrap:wrap;}
+        .nav-links a{text-decoration:none;color:var(--text);font-weight:500;font-size:0.85rem;padding:6px 12px;border-radius:6px;transition:all 0.2s;}
+        .nav-links a:hover,.nav-links a.active{background:var(--bg);color:var(--primary);}
+        section{padding:60px 24px;}
+        .section-title{text-align:center;margin-bottom:40px;}
+        .section-title h2{font-size:1.9rem;color:var(--primary);margin-bottom:8px;}
+        .section-title p{color:var(--text-light);}
+        .section-title .bar{width:50px;height:4px;background:var(--accent);margin:12px auto 0;border-radius:2px;}
+
+        .page-hero{background:var(--gradient);color:var(--white);padding:50px 24px;text-align:center;}
+        .page-hero h2{font-size:2.2rem;font-weight:800;margin-bottom:10px;}
+        .page-hero p{font-size:1.05rem;opacity:0.9;max-width:700px;margin:auto;}
+
+        /* Program Cards */
+        .programs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1200px;margin:auto;}
+        .program-card{background:var(--white);border-radius:12px;padding:28px;box-shadow:0 3px 14px rgba(85,60,154,0.08);border-top:3px solid var(--accent);transition:transform 0.2s;}
+        .program-card:hover{transform:translateY(-3px);}
+        .program-card h4{color:var(--primary);font-size:1.05rem;margin-bottom:8px;}
+        .program-card p{font-size:0.88rem;color:var(--text-light);}
+        .program-tag{display:inline-block;background:var(--bg);color:var(--accent);padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;margin-top:10px;}
+
+        /* Tables */
+        .table-wrap{max-width:1200px;margin:auto;background:var(--white);border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,0.06);}
+        .overflow-x{overflow-x:auto;}
+        table{width:100%;border-collapse:collapse;}
+        th{background:var(--primary);color:var(--white);padding:12px 14px;text-align:left;font-size:0.82rem;font-weight:600;}
+        td{padding:10px 14px;font-size:0.83rem;border-bottom:1px solid #f0e6ff;}
+        tr:hover{background:#f5f0ff;}
+
+        /* Blood Bank */
+        .bb-avail{display:flex;gap:6px;flex-wrap:wrap;}
+        .bb-group{background:var(--red);color:var(--white);padding:2px 8px;border-radius:4px;font-size:0.72rem;font-weight:600;}
+        .bb-group.available{background:var(--green);}
+
+        /* Tips */
+        .tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:1100px;margin:auto;}
+        .tip-card{background:var(--white);border-radius:10px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,0.05);border-left:4px solid var(--green);}
+        .tip-card h4{color:var(--green);font-size:0.95rem;margin-bottom:6px;}
+        .tip-card p{font-size:0.85rem;color:var(--text-light);}
+
+        /* Camps */
+        .camp-status{display:inline-block;padding:2px 10px;border-radius:12px;font-size:0.75rem;font-weight:600;}
+        .camp-upcoming{background:#fefcbf;color:#975a16;}
+        .camp-ongoing{background:#c6f6d5;color:var(--green);}
+
+        footer{background:var(--primary-dark);color:rgba(255,255,255,0.75);padding:40px 24px 20px;}
+        .footer-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;}
+        footer h4{color:var(--white);margin-bottom:12px;}footer p,footer li{font-size:0.88rem;line-height:1.8;}
+        footer ul{list-style:none;}footer a{color:rgba(255,255,255,0.75);}footer a:hover{color:var(--white);}
+        .footer-bottom{max-width:1100px;margin:20px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,0.15);text-align:center;font-size:0.82rem;}
+
+        @media(max-width:768px){
+            .gov-bar{flex-direction:column;text-align:center;}
+            .nav-inner{flex-direction:column;gap:10px;}.nav-links{justify-content:center;}
+            .page-hero h2{font-size:1.6rem;}
+            .footer-inner{grid-template-columns:1fr;}
+        }
+

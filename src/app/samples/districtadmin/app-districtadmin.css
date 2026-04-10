@@ -1,0 +1,140 @@
+:host {
+            --primary: #1a365d;
+            --accent: #2b6cb0;
+            --orange: #dd6b20;
+            --green: #2f855a;
+            --bg: #f7fafc;
+            --text: #2d3748;
+            --text-light: #718096;
+            --white: #fff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); }
+
+        .gov-top {
+            background: #1a365d; color: white; font-size: 0.78rem;
+            padding: 6px 24px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .gov-top a { color: rgba(255,255,255,0.8); text-decoration: none; margin-left: 10px; font-size: 0.78rem; }
+        .a11y button {
+            background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3);
+            color: white; padding: 2px 8px; margin-left: 3px; cursor: pointer; border-radius: 3px; font-size: 0.78rem;
+        }
+
+        .header {
+            background: white; padding: 12px 24px; display: flex; align-items: center;
+            justify-content: space-between; max-width: 1200px; margin: auto;
+        }
+        .header-brand { display: flex; align-items: center; gap: 16px; }
+        .emblem {
+            width: 60px; height: 60px; background: linear-gradient(135deg, #1a365d, #2b6cb0);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            color: white; font-weight: 800; font-size: 0.85rem; text-align: center; line-height: 1.1;
+        }
+        .header-text h1 { font-size: 1.4rem; color: var(--primary); line-height: 1.2; }
+        .header-text p { font-size: 0.82rem; color: var(--text-light); }
+        .header-right { display: flex; align-items: center; gap: 20px; }
+        .dm-badge { text-align: center; font-size: 0.78rem; color: var(--text-light); }
+        .dm-badge strong { display: block; color: var(--primary); font-size: 0.88rem; }
+
+        .main-nav { background: var(--primary); }
+        .nav-inner { max-width: 1200px; margin: auto; display: flex; align-items: center; flex-wrap: wrap; }
+        .main-nav a {
+            color: white; text-decoration: none; padding: 14px 18px;
+            font-size: 0.88rem; font-weight: 500; transition: background 0.2s;
+        }
+        .main-nav a:hover, .main-nav a.active { background: rgba(255,255,255,0.15); }
+
+        .page-hero {
+            background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+            color: white; padding: 40px 24px;
+        }
+        .page-hero-inner { max-width: 1200px; margin: auto; }
+        .page-hero h2 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+        .page-hero p { opacity: 0.9; font-size: 1.05rem; }
+        .breadcrumb { font-size: 0.85rem; opacity: 0.8; margin-bottom: 10px; }
+        .breadcrumb a { color: white; text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+
+        .page-content { max-width: 1200px; margin: auto; padding: 40px 24px; }
+
+        .section-block {
+            background: white; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+            padding: 30px; margin-bottom: 30px;
+        }
+        .section-block h3 {
+            font-size: 1.3rem; color: var(--primary); margin-bottom: 16px;
+            padding-bottom: 10px; border-bottom: 2px solid #ebf4ff;
+        }
+
+        /* Org Chart */
+        .org-chart { text-align: center; padding: 20px 0; }
+        .org-level { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 10px; }
+        .org-node {
+            background: var(--primary); color: white; padding: 14px 24px;
+            border-radius: 8px; min-width: 200px; text-align: center; position: relative;
+        }
+        .org-node.top { background: linear-gradient(135deg, #1a365d, #2b6cb0); font-size: 1rem; }
+        .org-node.mid { background: var(--accent); font-size: 0.92rem; }
+        .org-node.sub { background: var(--green); font-size: 0.88rem; }
+        .org-node.block { background: var(--orange); font-size: 0.85rem; min-width: 150px; }
+        .org-node strong { display: block; }
+        .org-node span { font-size: 0.78rem; opacity: 0.9; }
+        .org-connector { text-align: center; font-size: 1.5rem; color: var(--accent); margin: 6px 0; }
+
+        /* Officials Table */
+        .officials-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+        .officials-table th, .officials-table td {
+            padding: 12px 16px; text-align: left; border-bottom: 1px solid #edf2f7; font-size: 0.92rem;
+        }
+        .officials-table th { background: var(--primary); color: white; font-weight: 600; }
+        .officials-table tr:hover { background: #ebf4ff; }
+        .officials-table td:first-child { font-weight: 600; color: var(--primary); }
+
+        /* BDO Grid */
+        .bdo-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px; margin-top: 16px;
+        }
+        .bdo-card {
+            background: #ebf4ff; padding: 16px; border-radius: 8px;
+            border-left: 4px solid var(--accent);
+        }
+        .bdo-card h4 { font-size: 0.92rem; color: var(--primary); margin-bottom: 2px; }
+        .bdo-card p { font-size: 0.82rem; color: var(--text-light); }
+
+        /* Departments List */
+        .dept-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 10px; margin-top: 16px;
+        }
+        .dept-item {
+            padding: 12px 16px; background: var(--bg); border-radius: 6px;
+            font-size: 0.92rem; border-left: 3px solid var(--accent);
+        }
+
+        footer {
+            background: #0f2240; color: rgba(255,255,255,0.7); padding: 40px 24px 20px;
+        }
+        .footer-grid {
+            max-width: 1100px; margin: auto; display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px;
+        }
+        footer h4 { color: white; margin-bottom: 12px; font-size: 0.92rem; }
+        footer ul { list-style: none; }
+        footer li { font-size: 0.85rem; line-height: 2; }
+        footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+        footer a:hover { color: white; }
+        .footer-bottom {
+            max-width: 1100px; margin: 24px auto 0; padding-top: 16px;
+            border-top: 1px solid rgba(255,255,255,0.1); display: flex;
+            justify-content: space-between; font-size: 0.8rem; flex-wrap: wrap; gap: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .main-nav { overflow-x: auto; }
+            .header { flex-wrap: wrap; gap: 10px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .org-level { flex-direction: column; align-items: center; }
+        }
+

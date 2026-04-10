@@ -1,0 +1,117 @@
+:host {
+            --primary: #276749;
+            --primary-dark: #1a4731;
+            --accent: #38a169;
+            --gold: #d69e2e;
+            --brown: #744210;
+            --bg: #f0fff4;
+            --white: #ffffff;
+            --text: #2d3748;
+            --text-light: #718096;
+            --border: #c6f6d5;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); line-height: 1.6; background: var(--bg); }
+
+        /* Gov Header */
+        .gov-bar { background: var(--primary-dark); color: var(--white); padding: 8px 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; flex-wrap: wrap; gap: 8px; }
+        .gov-bar-left { display: flex; align-items: center; gap: 12px; }
+        .gov-bar-left img { height: 28px; }
+        .gov-bar-right { display: flex; gap: 10px; align-items: center; }
+        .gov-bar-right button { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: var(--white); padding: 2px 10px; border-radius: 3px; cursor: pointer; font-size: 0.8rem; }
+        .gov-bar-right button:hover { background: rgba(255,255,255,0.25); }
+
+        /* Navbar */
+        .navbar { background: var(--white); box-shadow: 0 2px 12px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+        .nav-inner { max-width: 1200px; margin: auto; display: flex; align-items: center; justify-content: space-between; padding: 10px 24px; }
+        .nav-brand { display: flex; align-items: center; gap: 12px; }
+        .nav-emblem { width: 44px; height: 44px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-weight: 800; font-size: 1.1rem; }
+        .nav-brand-text h1 { font-size: 1.25rem; color: var(--primary); line-height: 1.2; }
+        .nav-brand-text p { font-size: 0.72rem; color: var(--text-light); }
+        .nav-links { display: flex; gap: 6px; list-style: none; flex-wrap: wrap; }
+        .nav-links a { text-decoration: none; color: var(--text); font-size: 0.88rem; font-weight: 500; padding: 8px 12px; border-radius: 6px; transition: all 0.2s; }
+        .nav-links a:hover, .nav-links a.active { background: var(--accent); color: var(--white); }
+        .mobile-menu { display: none; background: none; border: 2px solid var(--primary); color: var(--primary); padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 1.1rem; }
+
+        /* Season Banner */
+        .season-banner { background: linear-gradient(90deg, var(--accent), var(--primary)); color: var(--white); text-align: center; padding: 10px 24px; font-size: 0.9rem; font-weight: 600; }
+        .season-banner span { background: var(--gold); color: var(--brown); padding: 2px 12px; border-radius: 20px; margin-left: 8px; font-size: 0.85rem; }
+
+        /* Hero */
+        .hero { background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, var(--accent) 100%); color: var(--white); padding: 60px 24px 50px; text-align: center; }
+        .hero h2 { font-size: 2.4rem; font-weight: 800; margin-bottom: 12px; }
+        .hero h2 .gold { color: var(--gold); }
+        .hero p { font-size: 1.1rem; opacity: 0.9; max-width: 700px; margin: 0 auto 30px; }
+        .hero-stats { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 20px; }
+        .hero-stat { text-align: center; }
+        .hero-stat h3 { font-size: 2rem; font-weight: 800; color: var(--gold); }
+        .hero-stat p { font-size: 0.85rem; opacity: 0.85; }
+
+        /* Sections */
+        section { padding: 50px 24px; }
+        .section-title { text-align: center; margin-bottom: 36px; }
+        .section-title h2 { font-size: 1.8rem; color: var(--primary); margin-bottom: 8px; }
+        .section-title p { color: var(--text-light); }
+        .section-title .bar { width: 50px; height: 4px; background: var(--accent); margin: 12px auto 0; border-radius: 2px; }
+        .container { max-width: 1200px; margin: auto; }
+
+        /* Quick Access */
+        .quick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; max-width: 1100px; margin: auto; }
+        .quick-card { background: var(--white); border-radius: 12px; padding: 28px 20px; text-align: center; box-shadow: 0 3px 12px rgba(0,0,0,0.06); transition: transform 0.2s, box-shadow 0.2s; border-top: 4px solid var(--accent); cursor: pointer; text-decoration: none; color: var(--text); display: block; }
+        .quick-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+        .quick-icon { font-size: 2.2rem; margin-bottom: 12px; }
+        .quick-card h4 { font-size: 0.95rem; color: var(--primary); margin-bottom: 4px; }
+        .quick-card p { font-size: 0.78rem; color: var(--text-light); }
+
+        /* Mandi Ticker */
+        .ticker-section { background: var(--primary-dark); padding: 16px 24px; }
+        .ticker-wrap { max-width: 1200px; margin: auto; display: flex; align-items: center; gap: 16px; overflow: hidden; }
+        .ticker-label { background: var(--gold); color: var(--brown); padding: 4px 16px; border-radius: 4px; font-weight: 700; font-size: 0.85rem; white-space: nowrap; }
+        .ticker-items { display: flex; gap: 32px; color: var(--white); font-size: 0.9rem; overflow-x: auto; white-space: nowrap; padding: 4px 0; }
+        .ticker-items span { display: inline-flex; align-items: center; gap: 6px; }
+        .ticker-up { color: #68d391; }
+        .ticker-down { color: #fc8181; }
+
+        /* News */
+        .news-list { max-width: 900px; margin: auto; }
+        .news-item { background: var(--white); border-radius: 8px; padding: 18px 24px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); display: flex; gap: 16px; align-items: flex-start; border-left: 4px solid var(--accent); }
+        .news-item.alert { border-left-color: #e53e3e; }
+        .news-item.warning { border-left-color: var(--gold); }
+        .news-date { background: var(--primary); color: var(--white); padding: 6px 12px; border-radius: 6px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+        .news-item h4 { font-size: 0.95rem; color: var(--primary); margin-bottom: 2px; }
+        .news-item p { font-size: 0.85rem; color: var(--text-light); }
+
+        /* Schemes Highlight */
+        .schemes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; max-width: 1100px; margin: auto; }
+        .scheme-card { background: var(--white); border-radius: 12px; padding: 28px; box-shadow: 0 3px 12px rgba(0,0,0,0.06); border-left: 5px solid var(--gold); }
+        .scheme-card h3 { color: var(--primary); font-size: 1.1rem; margin-bottom: 8px; }
+        .scheme-card p { font-size: 0.9rem; color: var(--text-light); margin-bottom: 12px; }
+        .scheme-card .amount { font-size: 1.4rem; font-weight: 800; color: var(--accent); }
+        .scheme-card .btn { display: inline-block; background: var(--accent); color: var(--white); padding: 8px 20px; border-radius: 6px; text-decoration: none; font-size: 0.85rem; font-weight: 600; margin-top: 10px; }
+        .scheme-card .btn:hover { background: var(--primary); }
+
+        /* Helpline */
+        .helpline { background: linear-gradient(135deg, var(--primary), var(--accent)); color: var(--white); text-align: center; padding: 40px 24px; }
+        .helpline h2 { font-size: 1.6rem; margin-bottom: 10px; }
+        .helpline .phone { font-size: 2.5rem; font-weight: 800; color: var(--gold); }
+        .helpline p { opacity: 0.9; margin-top: 8px; }
+
+        /* Footer */
+        .footer { background: var(--primary-dark); color: rgba(255,255,255,0.8); padding: 40px 24px 20px; }
+        .footer-inner { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; }
+        .footer h4 { color: var(--white); margin-bottom: 12px; }
+        .footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+        .footer a:hover { color: var(--white); }
+        .footer ul { list-style: none; }
+        .footer li { margin-bottom: 6px; font-size: 0.9rem; }
+        .footer-bottom { max-width: 1200px; margin: 20px auto 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.15); text-align: center; font-size: 0.82rem; }
+
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 1.6rem; }
+            .hero-stats { gap: 20px; }
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .gov-bar { font-size: 0.72rem; }
+            .quick-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+

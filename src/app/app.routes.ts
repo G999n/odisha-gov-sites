@@ -1,3 +1,94 @@
 import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+import { HomeComponent } from './pages/home/app-home';
+import { AboutComponent } from './pages/about/app-about';
+import { ContactComponent } from './pages/contact/app-contact';
+import { DisasterContactComponent } from './samples/disastercontact/app-disastercontact';
+import { DisasterCycloneComponent } from './samples/disastercyclone/app-disastercyclone';
+import { DisasterDashboardComponent } from './samples/disasterdashboard/app-disasterdashboard';
+import { DisasterFloodsComponent } from './samples/disasterfloods/app-disasterfloods';
+import { DisasterPreparednessComponent } from './samples/disasterpreparedness/app-disasterpreparedness';
+import { DisasterSheltersComponent } from './samples/disastershelters/app-disastershelters';
+import { DisasterComponent } from './samples/disaster/app-disaster';
+import { DistrictAboutComponent } from './samples/districtabout/app-districtabout';
+import { DistrictAdminComponent } from './samples/districtadmin/app-districtadmin';
+import { DistrictContactComponent } from './samples/districtcontact/app-districtcontact';
+import { DistrictRtiComponent } from './samples/districtrti/app-districtrti';
+import { DistrictSchemesComponent } from './samples/districtschemes/app-districtschemes';
+import { DistrictServicesComponent } from './samples/districtservices/app-districtservices';
+import { DistrictTendersComponent } from './samples/districttenders/app-districttenders';
+import { DistrictComponent } from './samples/district/app-district';
+import { GrievanceContactComponent } from './samples/grievancecontact/app-grievancecontact';
+import { GrievanceDepartmentsComponent } from './samples/grievancedepartments/app-grievancedepartments';
+import { GrievanceFaqComponent } from './samples/grievancefaq/app-grievancefaq';
+import { GrievanceStatsComponent } from './samples/grievancestats/app-grievancestats';
+import { GrievanceTrackComponent } from './samples/grievancetrack/app-grievancetrack';
+import { GrievanceComponent } from './samples/grievance/app-grievance';
+import { HealthAmbulanceComponent } from './samples/healthambulance/app-healthambulance';
+import { HealthBedsComponent } from './samples/healthbeds/app-healthbeds';
+import { HealthContactComponent } from './samples/healthcontact/app-healthcontact';
+import { HealthHospitalsComponent } from './samples/healthhospitals/app-healthhospitals';
+import { HealthProgramsComponent } from './samples/healthprograms/app-healthprograms';
+import { HealthSchemesComponent } from './samples/healthschemes/app-healthschemes';
+import { HealthComponent } from './samples/health/app-health';
+import { KrushiAdvisoryComponent } from './samples/krushiadvisory/app-krushiadvisory';
+import { KrushiContactComponent } from './samples/krushicontact/app-krushicontact';
+import { KrushiMandiComponent } from './samples/krushimandi/app-krushimandi';
+import { KrushiSchemesComponent } from './samples/krushischemes/app-krushischemes';
+import { KrushiServicesComponent } from './samples/krushiservices/app-krushiservices';
+import { KrushiWeatherComponent } from './samples/krushiweather/app-krushiweather';
+import { KrushiComponent } from './samples/krushi/app-krushi';
+import { TourismDestinationsComponent } from './samples/tourismdestinations/app-tourismdestinations';
+import { TourismEcoComponent } from './samples/tourismeco/app-tourismeco';
+import { TourismEventsComponent } from './samples/tourismevents/app-tourismevents';
+import { TourismGalleryComponent } from './samples/tourismgallery/app-tourismgallery';
+import { TourismHeritageComponent } from './samples/tourismheritage/app-tourismheritage';
+import { TourismPlanComponent } from './samples/tourismplan/app-tourismplan';
+import { TourismComponent } from './samples/tourism/app-tourism';
+ 
+export const routes: Routes = [
+  { path: '', component: HomeComponent },
+  { path: 'about', component: AboutComponent },
+  { path: 'contact', component: ContactComponent },
+  { path: 'samples/disaster-contact', component: DisasterContactComponent },
+  { path: 'samples/disaster-cyclone', component: DisasterCycloneComponent },
+  { path: 'samples/disaster-dashboard', component: DisasterDashboardComponent },
+  { path: 'samples/disaster-floods', component: DisasterFloodsComponent },
+  { path: 'samples/disaster-preparedness', component: DisasterPreparednessComponent },
+  { path: 'samples/disaster-shelters', component: DisasterSheltersComponent },
+  { path: 'samples/disaster', component: DisasterComponent },
+  { path: 'samples/district-about', component: DistrictAboutComponent },
+  { path: 'samples/district-admin', component: DistrictAdminComponent },
+  { path: 'samples/district-contact', component: DistrictContactComponent },
+  { path: 'samples/district-rti', component: DistrictRtiComponent },
+  { path: 'samples/district-schemes', component: DistrictSchemesComponent },
+  { path: 'samples/district-services', component: DistrictServicesComponent },
+  { path: 'samples/district-tenders', component: DistrictTendersComponent },
+  { path: 'samples/district', component: DistrictComponent },
+  { path: 'samples/grievance-contact', component: GrievanceContactComponent },
+  { path: 'samples/grievance-departments', component: GrievanceDepartmentsComponent },
+  { path: 'samples/grievance-faq', component: GrievanceFaqComponent },
+  { path: 'samples/grievance-stats', component: GrievanceStatsComponent },
+  { path: 'samples/grievance-track', component: GrievanceTrackComponent },
+  { path: 'samples/grievance', component: GrievanceComponent },
+  { path: 'samples/health-ambulance', component: HealthAmbulanceComponent },
+  { path: 'samples/health-beds', component: HealthBedsComponent },
+  { path: 'samples/health-contact', component: HealthContactComponent },
+  { path: 'samples/health-hospitals', component: HealthHospitalsComponent },
+  { path: 'samples/health-programs', component: HealthProgramsComponent },
+  { path: 'samples/health-schemes', component: HealthSchemesComponent },
+  { path: 'samples/health', component: HealthComponent },
+  { path: 'samples/krushi-advisory', component: KrushiAdvisoryComponent },
+  { path: 'samples/krushi-contact', component: KrushiContactComponent },
+  { path: 'samples/krushi-mandi', component: KrushiMandiComponent },
+  { path: 'samples/krushi-schemes', component: KrushiSchemesComponent },
+  { path: 'samples/krushi-services', component: KrushiServicesComponent },
+  { path: 'samples/krushi-weather', component: KrushiWeatherComponent },
+  { path: 'samples/krushi', component: KrushiComponent },
+  { path: 'samples/tourism-destinations', component: TourismDestinationsComponent },
+  { path: 'samples/tourism-eco', component: TourismEcoComponent },
+  { path: 'samples/tourism-events', component: TourismEventsComponent },
+  { path: 'samples/tourism-gallery', component: TourismGalleryComponent },
+  { path: 'samples/tourism-heritage', component: TourismHeritageComponent },
+  { path: 'samples/tourism-plan', component: TourismPlanComponent },
+  { path: 'samples/tourism', component: TourismComponent },
+];

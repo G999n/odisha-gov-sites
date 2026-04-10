@@ -1,0 +1,216 @@
+<div class="gov-bar">
+        <div class="gov-bar-inner">
+            <div class="gov-bar-left"><span>Government of Odisha | OSDMA</span></div>
+            <div class="gov-bar-right">
+                <a href="#main">Skip to Content</a><a href="#">Screen Reader</a>
+                <div class="font-size-controls"><button>A-</button><button>A</button><button>A+</button></div>
+                <a href="#">English</a><a href="#">Odia</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">&#9888;</div>
+                <div class="nav-title"><h1>OSDMA Disaster Dashboard</h1><p>Odisha State Disaster Management Authority</p></div>
+            </div>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/disaster">Home</a></li>
+                <li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li>
+                <li><a routerLink="/samples/disaster-cyclone" class="active">Cyclone Tracker</a></li>
+                <li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li>
+                <li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li>
+                <li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li>
+                <li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header" id="main">
+        <h2>Cyclone Tracker</h2>
+        <p>Bay of Bengal cyclonic system monitoring powered by IMD data</p>
+    </div>
+
+    <!-- Current Status -->
+    <section>
+        <div class="cyclone-status advisory">
+            <h3><span class="status-indicator yellow-dot"></span>Low Pressure Area Advisory</h3>
+            <p>A low-pressure area has formed over central Bay of Bengal (15.2&#176;N, 88.6&#176;E). IMD is monitoring for possible intensification. Fishermen are advised not to venture into deep sea areas until further notice.</p>
+        </div>
+
+        <div class="section-title">
+            <h2>Tracking Parameters</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="params-grid">
+            <div class="param-card">
+                <div class="label">Position</div>
+                <div class="value">15.2&#176;N, 88.6&#176;E</div>
+            </div>
+            <div class="param-card">
+                <div class="label">Sustained Wind Speed</div>
+                <div class="value">45 km/h</div>
+            </div>
+            <div class="param-card">
+                <div class="label">Category</div>
+                <div class="value">Low Pressure</div>
+            </div>
+            <div class="param-card">
+                <div class="label">Direction</div>
+                <div class="value">NW (315&#176;)</div>
+            </div>
+            <div class="param-card">
+                <div class="label">Speed of Movement</div>
+                <div class="value">12 km/h</div>
+            </div>
+            <div class="param-card">
+                <div class="label">Expected Landfall</div>
+                <div class="value">Not Applicable</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bay of Bengal Map -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Bay of Bengal Tracking</h2>
+            <p style="color:var(--text-light);font-size:0.9rem;">Simulated track of Cyclone Fani (2019) shown for demonstration</p>
+            <div class="bar"></div>
+        </div>
+        <div id="cyclone-map"></div>
+    </section>
+
+    
+    
+    
+
+    <!-- Historical Cyclones -->
+    <section>
+        <div class="section-title">
+            <h2>Historical Cyclones Affecting Odisha</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cyclone Name</th>
+                        <th>Year</th>
+                        <th>Category</th>
+                        <th>Max Wind (km/h)</th>
+                        <th>Landfall Location</th>
+                        <th>Casualties</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Fani</strong></td>
+                        <td>2019</td>
+                        <td><span class="badge badge-red">Very Severe</span></td>
+                        <td>175</td>
+                        <td>Puri</td>
+                        <td>89</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Amphan</strong></td>
+                        <td>2020</td>
+                        <td><span class="badge badge-red">Super Cyclone</span></td>
+                        <td>185</td>
+                        <td>Near Digha (WB/Odisha)</td>
+                        <td>98</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Yaas</strong></td>
+                        <td>2021</td>
+                        <td><span class="badge badge-orange">Very Severe</span></td>
+                        <td>140</td>
+                        <td>Balasore</td>
+                        <td>20</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Titli</strong></td>
+                        <td>2018</td>
+                        <td><span class="badge badge-orange">Very Severe</span></td>
+                        <td>150</td>
+                        <td>Gopalpur (Ganjam)</td>
+                        <td>77</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hudhud</strong></td>
+                        <td>2014</td>
+                        <td><span class="badge badge-red">Very Severe</span></td>
+                        <td>185</td>
+                        <td>Visakhapatnam (impact on S. Odisha)</td>
+                        <td>124</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Preparedness Checklist -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Cyclone Preparedness Checklist</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="checklist">
+            <div class="checklist-grid">
+                <div class="check-item"><div class="check-box"></div>Store drinking water for at least 3 days</div>
+                <div class="check-item"><div class="check-box"></div>Secure important documents in waterproof bags</div>
+                <div class="check-item"><div class="check-box"></div>Charge mobile phones and power banks fully</div>
+                <div class="check-item"><div class="check-box"></div>Stock non-perishable food items</div>
+                <div class="check-item"><div class="check-box"></div>Keep a battery-powered radio for updates</div>
+                <div class="check-item"><div class="check-box"></div>Know your nearest cyclone shelter location</div>
+                <div class="check-item"><div class="check-box"></div>Secure loose objects outside your home</div>
+                <div class="check-item"><div class="check-box"></div>Keep first aid kit and essential medicines ready</div>
+                <div class="check-item"><div class="check-box"></div>Trim tree branches near your house</div>
+                <div class="check-item"><div class="check-box"></div>Have an evacuation plan for your family</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMD Scale -->
+    <section>
+        <div class="section-title">
+            <h2>Cyclone Classification Scale</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="scale-grid">
+            <div class="scale-card">
+                <h3>IMD Classification (India)</h3>
+                <div class="scale-row"><span class="cat">Low Pressure Area</span><span>&lt; 31 km/h</span></div>
+                <div class="scale-row"><span class="cat">Depression</span><span>31-49 km/h</span></div>
+                <div class="scale-row"><span class="cat">Deep Depression</span><span>50-61 km/h</span></div>
+                <div class="scale-row"><span class="cat">Cyclonic Storm</span><span>62-88 km/h</span></div>
+                <div class="scale-row"><span class="cat">Severe Cyclonic Storm</span><span>89-117 km/h</span></div>
+                <div class="scale-row"><span class="cat">Very Severe Cyclonic Storm</span><span>118-166 km/h</span></div>
+                <div class="scale-row"><span class="cat">Extremely Severe Cyclonic Storm</span><span>167-221 km/h</span></div>
+                <div class="scale-row"><span class="cat">Super Cyclonic Storm</span><span>&gt; 222 km/h</span></div>
+            </div>
+            <div class="scale-card">
+                <h3>Saffir-Simpson Scale (International)</h3>
+                <div class="scale-row"><span class="cat">Tropical Depression</span><span>&lt; 63 km/h</span></div>
+                <div class="scale-row"><span class="cat">Tropical Storm</span><span>63-118 km/h</span></div>
+                <div class="scale-row"><span class="cat">Category 1</span><span>119-153 km/h</span></div>
+                <div class="scale-row"><span class="cat">Category 2</span><span>154-177 km/h</span></div>
+                <div class="scale-row"><span class="cat">Category 3</span><span>178-209 km/h</span></div>
+                <div class="scale-row"><span class="cat">Category 4</span><span>210-249 km/h</span></div>
+                <div class="scale-row"><span class="cat">Category 5</span><span>&gt; 250 km/h</span></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <div><h4>OSDMA Disaster Dashboard</h4><p>A real-time disaster monitoring and early warning platform developed for the Odisha State Disaster Management Authority.</p></div>
+            <div><h4>Quick Links</h4><ul><li><a routerLink="/samples/disaster">Home</a></li><li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li><li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li><li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li></ul></div>
+            <div><h4>Resources</h4><ul><li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li><li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li><li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li><li><a routerLink="/">Back to Portfolio</a></li></ul></div>
+            <div><h4>Contact OSDMA</h4><ul><li>Rajiv Bhawan, Unit-V</li><li>Bhubaneswar, Odisha</li><li>0674-2534177</li><li>osdma@odisha.gov.in</li></ul></div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 OSDMA, Government of Odisha. Designed &amp; Developed by DigiOdisha Solutions.</div>
+    </footer>
+
+
+

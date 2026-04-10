@@ -1,0 +1,81 @@
+:host{--primary:#553c9a;--primary-dark:#3c2a6e;--accent:#805ad5;--green:#276749;--red:#e53e3e;--blue:#2b6cb0;--bg:#faf5ff;--white:#ffffff;--text:#2d3748;--text-light:#718096;--gradient:linear-gradient(135deg,#553c9a 0%,#805ad5 100%);}
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;color:var(--text);line-height:1.6;background:var(--bg);}
+        a{color:var(--primary);text-decoration:none;}
+        .gov-bar{background:var(--primary-dark);color:var(--white);padding:6px 24px;display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;flex-wrap:wrap;gap:8px;}
+        .gov-bar-left{display:flex;align-items:center;gap:12px;}.gov-bar-right{display:flex;align-items:center;gap:10px;}
+        .gov-bar a{color:#e9d8fd;}.gov-bar a:hover{color:var(--white);}
+        .skip-link{background:var(--accent);padding:2px 10px;border-radius:3px;color:var(--white)!important;}
+        .font-controls button{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);color:var(--white);padding:1px 8px;cursor:pointer;border-radius:3px;font-size:0.75rem;}
+        .lang-switch{background:rgba(255,255,255,0.1);padding:2px 10px;border-radius:3px;}
+        .navbar{background:var(--white);box-shadow:0 2px 12px rgba(85,60,154,0.1);position:sticky;top:0;z-index:100;}
+        .nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 24px;}
+        .nav-brand{display:flex;align-items:center;gap:12px;}
+        .nav-emblem{width:44px;height:44px;background:var(--gradient);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:800;font-size:1.1rem;}
+        .nav-title h1{font-size:1.2rem;color:var(--primary);line-height:1.2;}.nav-title p{font-size:0.72rem;color:var(--text-light);}
+        .nav-links{display:flex;gap:6px;list-style:none;flex-wrap:wrap;}
+        .nav-links a{text-decoration:none;color:var(--text);font-weight:500;font-size:0.85rem;padding:6px 12px;border-radius:6px;transition:all 0.2s;}
+        .nav-links a:hover,.nav-links a.active{background:var(--bg);color:var(--primary);}
+        section{padding:60px 24px;}
+        .section-title{text-align:center;margin-bottom:40px;}
+        .section-title h2{font-size:1.9rem;color:var(--primary);margin-bottom:8px;}
+        .section-title p{color:var(--text-light);}
+        .section-title .bar{width:50px;height:4px;background:var(--accent);margin:12px auto 0;border-radius:2px;}
+
+        /* Emergency Numbers Hero */
+        .emergency-hero{background:linear-gradient(135deg,var(--red),#9b2c2c);color:var(--white);padding:60px 24px;text-align:center;}
+        .emergency-hero h2{font-size:1.6rem;font-weight:700;margin-bottom:30px;opacity:0.95;}
+        .emergency-numbers{display:flex;justify-content:center;gap:50px;flex-wrap:wrap;}
+        .emer-num{text-align:center;}
+        .emer-num h3{font-size:3.5rem;font-weight:900;line-height:1;}
+        .emer-num p{font-size:1rem;opacity:0.9;margin-top:6px;}
+
+        /* Helpline Table */
+        .table-wrap{max-width:1200px;margin:auto;background:var(--white);border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,0.06);}
+        .overflow-x{overflow-x:auto;}
+        table{width:100%;border-collapse:collapse;}
+        th{background:var(--primary);color:var(--white);padding:12px 14px;text-align:left;font-size:0.82rem;font-weight:600;}
+        td{padding:10px 14px;font-size:0.83rem;border-bottom:1px solid #f0e6ff;}
+        tr:hover{background:#f5f0ff;}
+        .hl-number{font-weight:800;color:var(--red);font-size:1rem;}
+
+        /* Forms */
+        .form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:30px;max-width:1200px;margin:auto;}
+        .form-card{background:var(--white);border-radius:12px;padding:32px;box-shadow:0 3px 14px rgba(85,60,154,0.08);}
+        .form-card h3{color:var(--primary);font-size:1.2rem;margin-bottom:20px;}
+        .form-row{margin-bottom:16px;}
+        .form-row label{display:block;font-size:0.85rem;font-weight:600;color:var(--primary);margin-bottom:4px;}
+        .form-row input,.form-row select,.form-row textarea{
+            width:100%;padding:10px 14px;border:1px solid #e2d6f7;border-radius:8px;font-size:0.9rem;background:var(--bg);font-family:inherit;
+        }
+        .form-row textarea{height:100px;resize:vertical;}
+        .form-submit{background:var(--primary);color:var(--white);border:none;padding:12px 32px;border-radius:8px;font-weight:700;cursor:pointer;font-size:0.95rem;width:100%;}
+        .form-submit:hover{background:var(--primary-dark);}
+
+        /* Address */
+        .address-card{background:var(--white);border-radius:12px;padding:32px;box-shadow:0 3px 14px rgba(85,60,154,0.08);max-width:600px;margin:auto;}
+        .address-card h3{color:var(--primary);margin-bottom:16px;font-size:1.2rem;}
+        .address-card p{font-size:0.9rem;color:var(--text);margin-bottom:8px;}
+
+        /* Telemedicine & Apps */
+        .tele-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:900px;margin:auto;}
+        .tele-card{background:var(--white);border-radius:12px;padding:28px;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,0.05);}
+        .tele-card h4{color:var(--primary);font-size:1.1rem;margin-bottom:8px;}
+        .tele-card p{font-size:0.88rem;color:var(--text-light);margin-bottom:12px;}
+        .tele-btn{display:inline-block;background:var(--accent);color:var(--white);padding:8px 24px;border-radius:6px;font-weight:600;font-size:0.85rem;}
+
+        footer{background:var(--primary-dark);color:rgba(255,255,255,0.75);padding:40px 24px 20px;}
+        .footer-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;}
+        footer h4{color:var(--white);margin-bottom:12px;}footer p,footer li{font-size:0.88rem;line-height:1.8;}
+        footer ul{list-style:none;}footer a{color:rgba(255,255,255,0.75);}footer a:hover{color:var(--white);}
+        .footer-bottom{max-width:1100px;margin:20px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,0.15);text-align:center;font-size:0.82rem;}
+
+        @media(max-width:768px){
+            .gov-bar{flex-direction:column;text-align:center;}
+            .nav-inner{flex-direction:column;gap:10px;}.nav-links{justify-content:center;}
+            .emer-num h3{font-size:2.5rem;}
+            .emergency-numbers{gap:30px;}
+            .form-grid{grid-template-columns:1fr;}
+            .footer-inner{grid-template-columns:1fr;}
+        }
+

@@ -1,0 +1,235 @@
+<div class="gov-bar">
+        <div class="gov-bar-inner">
+            <div class="gov-bar-left"><span>Government of Odisha | OSDMA</span></div>
+            <div class="gov-bar-right">
+                <a href="#main">Skip to Content</a><a href="#">Screen Reader</a>
+                <div class="font-size-controls"><button>A-</button><button>A</button><button>A+</button></div>
+                <a href="#">English</a><a href="#">Odia</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">&#9888;</div>
+                <div class="nav-title"><h1>OSDMA Disaster Dashboard</h1><p>Odisha State Disaster Management Authority</p></div>
+            </div>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/disaster">Home</a></li>
+                <li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li>
+                <li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li>
+                <li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li>
+                <li><a routerLink="/samples/disaster-shelters" class="active">Shelters &amp; Relief</a></li>
+                <li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li>
+                <li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header" id="main">
+        <h2>Shelters &amp; Relief Operations</h2>
+        <p>Shelter infrastructure and relief distribution tracking</p>
+    </div>
+
+    <!-- Shelter Statistics -->
+    <section>
+        <div class="section-title">
+            <h2>Shelter Infrastructure</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="stat-grid">
+            <div class="stat-card">
+                <div class="num">879</div>
+                <div class="label">Total Shelters</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">203</div>
+                <div class="label">Multipurpose Cyclone Shelters</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">412</div>
+                <div class="label">Flood Shelters</div>
+            </div>
+            <div class="stat-card">
+                <div class="num">264</div>
+                <div class="label">School Shelters</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search / Filter -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>Shelter Directory</h2>
+            <p>Search and locate shelters across Odisha</p>
+            <div class="bar"></div>
+        </div>
+        <div class="search-bar">
+            <select>
+                <option value="">-- Select District --</option>
+                <option>Puri</option><option>Ganjam</option><option>Khurda</option>
+                <option>Jagatsinghpur</option><option>Kendrapara</option><option>Balasore</option>
+                <option>Bhadrak</option><option>Cuttack</option><option>Jajpur</option><option>Mayurbhanj</option>
+            </select>
+            <select>
+                <option value="">-- Shelter Type --</option>
+                <option>Multipurpose Cyclone Shelter</option>
+                <option>Flood Shelter</option>
+                <option>School Shelter</option>
+            </select>
+            <button type="button">Search</button>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Shelter Name</th>
+                        <th>Type</th>
+                        <th>District</th>
+                        <th>Block</th>
+                        <th>Capacity</th>
+                        <th>GPS</th>
+                        <th>Occupancy</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>MCS Penthakota</td><td>Cyclone</td><td>Puri</td><td>Puri Sadar</td><td>2,000</td><td>19.79&#176;N, 85.82&#176;E</td><td>340</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>MCS Astaranga</td><td>Cyclone</td><td>Puri</td><td>Astaranga</td><td>1,500</td><td>19.98&#176;N, 86.17&#176;E</td><td>0</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                    <tr><td>Flood Shelter Marshaghai</td><td>Flood</td><td>Kendrapara</td><td>Marshaghai</td><td>800</td><td>20.44&#176;N, 86.72&#176;E</td><td>210</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>MCS Erasama</td><td>Cyclone</td><td>Jagatsinghpur</td><td>Erasama</td><td>2,500</td><td>20.25&#176;N, 86.56&#176;E</td><td>680</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>School Shelter Balasore HQ</td><td>School</td><td>Balasore</td><td>Balasore Sadar</td><td>600</td><td>21.49&#176;N, 86.93&#176;E</td><td>0</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                    <tr><td>MCS Gopalpur</td><td>Cyclone</td><td>Ganjam</td><td>Chhatrapur</td><td>1,800</td><td>19.26&#176;N, 84.88&#176;E</td><td>520</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>Flood Shelter Jajpur Road</td><td>Flood</td><td>Jajpur</td><td>Jajpur</td><td>1,000</td><td>20.85&#176;N, 86.33&#176;E</td><td>0</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                    <tr><td>MCS Paradip</td><td>Cyclone</td><td>Jagatsinghpur</td><td>Kujang</td><td>3,000</td><td>20.31&#176;N, 86.61&#176;E</td><td>890</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>School Shelter Bhadrak Town</td><td>School</td><td>Bhadrak</td><td>Bhadrak Sadar</td><td>500</td><td>21.06&#176;N, 86.50&#176;E</td><td>120</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>MCS Chandbali</td><td>Cyclone</td><td>Bhadrak</td><td>Chandbali</td><td>2,000</td><td>20.77&#176;N, 86.74&#176;E</td><td>0</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                    <tr><td>Flood Shelter Soro</td><td>Flood</td><td>Balasore</td><td>Soro</td><td>700</td><td>21.30&#176;N, 86.69&#176;E</td><td>185</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>MCS Rajnagar</td><td>Cyclone</td><td>Kendrapara</td><td>Rajnagar</td><td>1,200</td><td>20.73&#176;N, 86.96&#176;E</td><td>0</td><td><span class="badge badge-red">Closed</span></td></tr>
+                    <tr><td>School Shelter Cuttack City</td><td>School</td><td>Cuttack</td><td>Cuttack Sadar</td><td>400</td><td>20.46&#176;N, 85.88&#176;E</td><td>80</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>Flood Shelter Pattamundai</td><td>Flood</td><td>Kendrapara</td><td>Pattamundai</td><td>900</td><td>20.58&#176;N, 86.56&#176;E</td><td>310</td><td><span class="badge badge-green">Open</span></td></tr>
+                    <tr><td>MCS Konark</td><td>Cyclone</td><td>Puri</td><td>Konark</td><td>1,600</td><td>19.88&#176;N, 86.09&#176;E</td><td>0</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Relief Distribution -->
+    <section>
+        <div class="section-title">
+            <h2>Relief Distribution Tracker</h2>
+            <p>Items distributed during current relief operations</p>
+            <div class="bar"></div>
+        </div>
+        <div class="relief-grid">
+            <div class="relief-card">
+                <div class="icon">&#127858;</div>
+                <div class="qty">48,500</div>
+                <div class="item">Food Packets</div>
+            </div>
+            <div class="relief-card">
+                <div class="icon">&#128167;</div>
+                <div class="qty">1,25,000</div>
+                <div class="item">Water Pouches</div>
+            </div>
+            <div class="relief-card">
+                <div class="icon">&#127978;</div>
+                <div class="qty">8,200</div>
+                <div class="item">Tarpaulins</div>
+            </div>
+            <div class="relief-card">
+                <div class="icon">&#128138;</div>
+                <div class="qty">12,400</div>
+                <div class="item">Medicine Kits</div>
+            </div>
+            <div class="relief-card">
+                <div class="icon">&#127868;</div>
+                <div class="qty">3,600</div>
+                <div class="item">Baby Food Packs</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NDRF/ODRAF Teams -->
+    <section class="bg-alt">
+        <div class="section-title">
+            <h2>NDRF / ODRAF Team Deployment</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr><th>Team</th><th>Agency</th><th>Deployed Location</th><th>District</th><th>Strength</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>NDRF Team 1</td><td>NDRF 3rd Bn</td><td>Gopalpur</td><td>Ganjam</td><td>45</td><td><span class="badge badge-green">Active</span></td></tr>
+                    <tr><td>NDRF Team 2</td><td>NDRF 3rd Bn</td><td>Paradip</td><td>Jagatsinghpur</td><td>45</td><td><span class="badge badge-green">Active</span></td></tr>
+                    <tr><td>NDRF Team 3</td><td>NDRF 10th Bn</td><td>Balasore Town</td><td>Balasore</td><td>45</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                    <tr><td>NDRF Team 4</td><td>NDRF 10th Bn</td><td>Puri Town</td><td>Puri</td><td>45</td><td><span class="badge badge-green">Active</span></td></tr>
+                    <tr><td>ODRAF Team A</td><td>ODRAF</td><td>Chhatrapur</td><td>Ganjam</td><td>32</td><td><span class="badge badge-green">Active</span></td></tr>
+                    <tr><td>ODRAF Team B</td><td>ODRAF</td><td>Erasama</td><td>Jagatsinghpur</td><td>32</td><td><span class="badge badge-green">Active</span></td></tr>
+                    <tr><td>ODRAF Team C</td><td>ODRAF</td><td>Kendrapara Town</td><td>Kendrapara</td><td>32</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                    <tr><td>ODRAF Team D</td><td>ODRAF</td><td>Bhadrak Town</td><td>Bhadrak</td><td>32</td><td><span class="badge badge-yellow">Standby</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- How to Reach Shelter -->
+    <section>
+        <div class="section-title">
+            <h2>How to Reach Your Nearest Shelter</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="how-to">
+            <div class="step-grid">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h4>Dial 1077 or 112</h4>
+                    <p>Call the flood or emergency helpline. Operators will guide you to the nearest open shelter in your area.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h4>Follow Signage</h4>
+                    <p>Look for blue cyclone shelter signboards on main roads. All MPCS shelters have reflective markers visible at night.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h4>Contact Local Authority</h4>
+                    <p>Reach out to your Sarpanch, Ward Member, or Block Development Officer for shelter directions and transport.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">4</div>
+                    <h4>Use SATARK App</h4>
+                    <p>Download the OSDMA SATARK app for GPS-based shelter navigation and real-time occupancy updates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shelter Locator Map -->
+    <section style="padding:60px 24px;background:var(--bg-section);">
+        <div style="text-align:center;margin-bottom:36px;">
+            <h2 style="font-size:1.8rem;color:var(--primary-dark);margin-bottom:8px;">Shelter Locator Map</h2>
+            <p style="color:var(--text-light);font-size:0.9rem;">Click on markers to see shelter details, capacity, and current occupancy</p>
+        </div>
+        <div id="shelter-map" style="max-width:1100px;margin:0 auto;height:480px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.1);z-index:1;"></div>
+    </section>
+
+    
+    
+    
+
+    <footer>
+        <div class="footer-inner">
+            <div><h4>OSDMA Disaster Dashboard</h4><p>A real-time disaster monitoring and early warning platform developed for the Odisha State Disaster Management Authority.</p></div>
+            <div><h4>Quick Links</h4><ul><li><a routerLink="/samples/disaster">Home</a></li><li><a routerLink="/samples/disaster-dashboard">Live Dashboard</a></li><li><a routerLink="/samples/disaster-cyclone">Cyclone Tracker</a></li><li><a routerLink="/samples/disaster-floods">Flood Alerts</a></li></ul></div>
+            <div><h4>Resources</h4><ul><li><a routerLink="/samples/disaster-shelters">Shelters &amp; Relief</a></li><li><a routerLink="/samples/disaster-preparedness">Preparedness</a></li><li><a routerLink="/samples/disaster-contact">Contact &amp; Helpline</a></li><li><a routerLink="/">Back to Portfolio</a></li></ul></div>
+            <div><h4>Contact OSDMA</h4><ul><li>Rajiv Bhawan, Unit-V</li><li>Bhubaneswar, Odisha</li><li>0674-2534177</li><li>osdma@odisha.gov.in</li></ul></div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 OSDMA, Government of Odisha. Designed &amp; Developed by DigiOdisha Solutions.</div>
+    </footer>
+
+
+

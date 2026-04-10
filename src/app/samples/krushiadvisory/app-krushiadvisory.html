@@ -1,0 +1,390 @@
+<div class="gov-bar">
+        <span>Government of Odisha | Department of Agriculture & Farmers' Empowerment</span>
+        <div class="gov-bar-right">
+            <button onclick="document.body.style.fontSize='1.1em'">A+</button>
+            <button onclick="document.body.style.fontSize='1em'">A</button>
+            <button onclick="document.body.style.fontSize='0.9em'">A-</button>
+            <button onclick="document.body.style.filter=document.body.style.filter?'':'grayscale(1) contrast(1.2)'">High Contrast</button>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">KO</div>
+                <div class="nav-brand-text">
+                    <h1>Krushi Odisha</h1>
+                    <p>Department of Agriculture & Farmers' Empowerment</p>
+                </div>
+            </div>
+            <button class="mobile-menu" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">&#9776;</button>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/krushi">Home</a></li>
+                <li><a routerLink="/samples/krushi-advisory" class="active">Crop Advisory</a></li>
+                <li><a routerLink="/samples/krushi-schemes">Schemes</a></li>
+                <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                <li><a routerLink="/samples/krushi-weather">Weather</a></li>
+                <li><a routerLink="/samples/krushi-services">Farmer Services</a></li>
+                <li><a routerLink="/samples/krushi-contact">Contact & Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h2>Crop Advisory</h2>
+        <p>Season-wise, crop-specific guidance for Odisha farmers from agricultural experts and KVK scientists</p>
+    </div>
+
+    <!-- Season Selector -->
+    <section>
+        <div class="season-selector">
+            <button class="season-btn">Kharif (Jun-Oct)</button>
+            <button class="season-btn active">Rabi (Nov-Mar)</button>
+            <button class="season-btn">Zaid (Apr-Jun)</button>
+        </div>
+
+        <div class="section-title">
+            <h2>Crop-wise Advisory &mdash; Rabi Season</h2>
+            <div class="bar"></div>
+        </div>
+
+        <div class="crop-grid container">
+            <!-- Paddy -->
+            <div class="crop-card">
+                <h3>&#127806; Paddy (Rice)</h3>
+                <div class="stage">Harvesting / Post-Harvest Stage</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Complete harvesting at 80% grain maturity (golden yellow panicles)</li>
+                    <li>Dry harvested paddy to 14% moisture before storage</li>
+                    <li>Use tarpaulin sheets for drying; avoid road-side drying</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge moderate">Moderate</span> Grain discoloration reported in late-sown fields. Apply fungicide if infection exceeds 5%.</p>
+                <h4>Irrigation</h4>
+                <p>Drain fields 10 days before harvest for easy machine operation.</p>
+            </div>
+
+            <!-- Groundnut -->
+            <div class="crop-card">
+                <h3>&#129372; Groundnut</h3>
+                <div class="stage">Pegging & Pod Formation</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Apply gypsum at 200 kg/ha at pegging stage</li>
+                    <li>Ensure calcium availability for proper pod filling</li>
+                    <li>Earthing up after 30-35 DAS (days after sowing)</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge">High</span> Tikka disease (Cercospora) active in Ganjam, Gajapati. Spray Mancozeb 75% WP @ 2g/litre.</p>
+                <h4>Irrigation</h4>
+                <p>Critical irrigation at pegging and pod filling. Maintain soil moisture at field capacity.</p>
+            </div>
+
+            <!-- Turmeric -->
+            <div class="crop-card">
+                <h3>&#129389; Turmeric</h3>
+                <div class="stage">Maturity & Harvesting</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Harvest when leaves turn yellow and dry (7-9 months after planting)</li>
+                    <li>Cure rhizomes by boiling for 45-60 minutes</li>
+                    <li>Sun-dry for 10-15 days, polish before marketing</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge low">Low</span> Rhizome rot risk low in well-drained soils. Avoid waterlogging.</p>
+                <h4>Irrigation</h4>
+                <p>Stop irrigation 15-20 days before harvest.</p>
+            </div>
+
+            <!-- Black Gram -->
+            <div class="crop-card">
+                <h3>&#127812; Black Gram (Biri)</h3>
+                <div class="stage">Flowering & Pod Setting</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Spray 2% DAP foliar at flowering for better pod setting</li>
+                    <li>Nipping of terminal buds for bushy growth in tall varieties</li>
+                    <li>Apply light irrigation at flowering and pod filling</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge">High</span> Pod borer (Maruca) active. Install pheromone traps @ 5/ha. Spray Emamectin benzoate 5% SG.</p>
+                <h4>Irrigation</h4>
+                <p>One irrigation at flowering and one at pod filling stage is critical.</p>
+            </div>
+
+            <!-- Sugarcane -->
+            <div class="crop-card">
+                <h3>&#127854; Sugarcane</h3>
+                <div class="stage">Grand Growth Phase</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Apply 3rd dose of Nitrogen (1/3 of total N) with earthing up</li>
+                    <li>Detrash lower dried leaves for better aeration</li>
+                    <li>Propping of tall canes to prevent lodging</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge moderate">Moderate</span> Early shoot borer may appear. Release Trichogramma chilonis @ 50,000/ha.</p>
+                <h4>Irrigation</h4>
+                <p>Irrigate at 10-day interval during grand growth. Do not allow water stress.</p>
+            </div>
+
+            <!-- Vegetables -->
+            <div class="crop-card">
+                <h3>&#129382; Vegetables</h3>
+                <div class="stage">Active Growing / Harvesting</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Tomato: Staking and pruning of side shoots for better yield</li>
+                    <li>Brinjal: Apply boron spray to prevent fruit cracking</li>
+                    <li>Cabbage/Cauliflower: Blanching of curds for white color</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge">High</span> Fruit borer in tomato. Use neem-based bio-pesticide. Diamond back moth active in cabbage.</p>
+                <h4>Irrigation</h4>
+                <p>Drip irrigation recommended. Mulching with paddy straw reduces water need by 30%.</p>
+            </div>
+
+            <!-- Cotton -->
+            <div class="crop-card">
+                <h3>&#128302; Cotton</h3>
+                <div class="stage">Picking Stage</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Pick only fully opened bolls; avoid mixing with trash</li>
+                    <li>Sun-dry picked cotton to 8-10% moisture</li>
+                    <li>Grade and pack separately for better market price</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge low">Low</span> Pink bollworm risk reduces at picking stage. Destroy crop residues after final picking.</p>
+                <h4>Irrigation</h4>
+                <p>No irrigation needed at picking stage.</p>
+            </div>
+
+            <!-- Mustard -->
+            <div class="crop-card">
+                <h3>&#127805; Mustard</h3>
+                <div class="stage">Flowering & Siliqua Formation</div>
+                <h4>Recommended Actions</h4>
+                <ul>
+                    <li>Spray Borax 0.2% at flowering for better seed setting</li>
+                    <li>Apply second irrigation at siliqua formation stage</li>
+                    <li>Monitor for aphid infestation on terminal shoots</li>
+                </ul>
+                <h4>Pest/Disease Alert</h4>
+                <p><span class="pest-badge">High</span> Mustard aphid active in Mayurbhanj, Keonjhar. Spray Dimethoate 30 EC @ 1ml/litre if ETL reached.</p>
+                <h4>Irrigation</h4>
+                <p>Two critical irrigations: at flowering and at siliqua development.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- District-wise Advisory -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>District-wise Specific Advisories</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="district-grid">
+            <div class="district-card">
+                <h3>Cuttack District</h3>
+                <p>Paddy harvesting underway in Mahanadi delta region. Brown plant hopper alert in Banki and Athagarh blocks. Ensure proper grain drying. Groundnut sowing recommended for rice fallows by April 15.</p>
+            </div>
+            <div class="district-card">
+                <h3>Bargarh District</h3>
+                <p>Western Odisha rice bowl: complete Rabi paddy harvest before April 10. Prepare land for summer moong cultivation. Irrigated fields suitable for sunflower as catch crop. Contact Bargarh KVK for seed availability.</p>
+            </div>
+            <div class="district-card">
+                <h3>Koraput District</h3>
+                <p>Tribal highland zone: turmeric and ginger harvesting at peak. Process and cure immediately after harvest. Black pepper training on support structures recommended. Coffee plantation pruning to be completed this month.</p>
+            </div>
+            <div class="district-card">
+                <h3>Ganjam District</h3>
+                <p>Sugarcane belt: complete earthing up and propping by mid-April. Cashew harvesting in progress in Chikiti and Patrapur. Groundnut crop needs critical irrigation at pegging. Coconut gardens: apply 2nd dose of fertilizer.</p>
+            </div>
+            <div class="district-card">
+                <h3>Mayurbhanj District</h3>
+                <p>Mustard aphid severe in Baripada and Udala blocks; immediate spraying recommended. Lac cultivation: pruning of host trees for summer broodlac. Tasar silkworm rearing preparation for pre-seed crop. Maize: apply 2nd top dressing of nitrogen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pest & Disease Alert -->
+    <section>
+        <div class="section-title">
+            <h2>Pest & Disease Alert Dashboard</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="container" style="overflow-x:auto;">
+            <table class="alert-table">
+                <thead>
+                    <tr>
+                        <th>Pest/Disease</th>
+                        <th>Crop</th>
+                        <th>Affected Districts</th>
+                        <th>Severity</th>
+                        <th>Recommended Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Brown Plant Hopper (BPH)</td>
+                        <td>Paddy</td>
+                        <td>Cuttack, Puri, Kendrapara</td>
+                        <td class="severity-high">HIGH</td>
+                        <td>Drain water, spray Pymetrozine 50% WG @ 0.3g/L</td>
+                    </tr>
+                    <tr>
+                        <td>Tikka Disease (Cercospora)</td>
+                        <td>Groundnut</td>
+                        <td>Ganjam, Gajapati</td>
+                        <td class="severity-high">HIGH</td>
+                        <td>Spray Mancozeb 75% WP @ 2g/L at 15-day interval</td>
+                    </tr>
+                    <tr>
+                        <td>Mustard Aphid</td>
+                        <td>Mustard</td>
+                        <td>Mayurbhanj, Keonjhar</td>
+                        <td class="severity-high">HIGH</td>
+                        <td>Spray Dimethoate 30 EC @ 1ml/L at ETL (50 aphids/plant)</td>
+                    </tr>
+                    <tr>
+                        <td>Pod Borer (Maruca)</td>
+                        <td>Black Gram</td>
+                        <td>Bolangir, Kalahandi</td>
+                        <td class="severity-moderate">MODERATE</td>
+                        <td>Install pheromone traps, spray Emamectin benzoate 5% SG</td>
+                    </tr>
+                    <tr>
+                        <td>Fruit & Shoot Borer</td>
+                        <td>Brinjal</td>
+                        <td>Sambalpur, Jharsuguda</td>
+                        <td class="severity-moderate">MODERATE</td>
+                        <td>Clip infested shoots, use neem oil 5ml/L</td>
+                    </tr>
+                    <tr>
+                        <td>Early Shoot Borer</td>
+                        <td>Sugarcane</td>
+                        <td>Ganjam, Nayagarh</td>
+                        <td class="severity-moderate">MODERATE</td>
+                        <td>Release Trichogramma chilonis @ 50,000/ha</td>
+                    </tr>
+                    <tr>
+                        <td>Leaf Curl Virus</td>
+                        <td>Tomato</td>
+                        <td>Khordha, Angul</td>
+                        <td class="severity-low">LOW</td>
+                        <td>Remove infected plants, control whitefly vector</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Agricultural Calendar -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>Agricultural Calendar &mdash; Odisha</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="container" style="overflow-x:auto;">
+            <table class="calendar-table">
+                <thead>
+                    <tr>
+                        <th>Month</th>
+                        <th>Major Activities</th>
+                        <th>Crops in Focus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>January</strong></td><td>Rabi crop management, irrigation, fertilizer top dressing</td><td>Mustard, Potato, Groundnut, Vegetables</td></tr>
+                    <tr><td><strong>February</strong></td><td>Pest monitoring, IPM in Rabi crops, potato harvesting</td><td>Mustard, Gram, Sunflower, Potato</td></tr>
+                    <tr><td><strong>March</strong></td><td>Rabi harvest, summer ploughing, seed procurement</td><td>Mustard, Paddy (Rabi), Vegetables</td></tr>
+                    <tr><td><strong>April</strong></td><td>Summer moong sowing, sugarcane planting, fruit harvesting</td><td>Moong, Watermelon, Mango, Sugarcane</td></tr>
+                    <tr><td><strong>May</strong></td><td>Land preparation for Kharif, nursery bed for paddy</td><td>Paddy (nursery), Green manure crops</td></tr>
+                    <tr><td><strong>June</strong></td><td>Kharif sowing with monsoon onset, transplanting paddy</td><td>Paddy, Maize, Arhar, Groundnut</td></tr>
+                    <tr><td><strong>July</strong></td><td>Transplanting, weed management, first fertilizer dose</td><td>Paddy, Cotton, Vegetables, Turmeric</td></tr>
+                    <tr><td><strong>August</strong></td><td>Pest surveillance, top dressing, intercultural operations</td><td>Paddy, Cotton, Sugarcane, Black Gram</td></tr>
+                    <tr><td><strong>September</strong></td><td>Flood monitoring, IPM, 2nd top dressing</td><td>Paddy, Kharif pulses, Vegetables</td></tr>
+                    <tr><td><strong>October</strong></td><td>Kharif harvest begins, Rabi seed bed preparation</td><td>Paddy, Black Gram, Green Gram</td></tr>
+                    <tr><td><strong>November</strong></td><td>Rabi sowing, paddy threshing and drying</td><td>Mustard, Potato, Groundnut (Rabi)</td></tr>
+                    <tr><td><strong>December</strong></td><td>Rabi crop establishment, irrigation scheduling</td><td>All Rabi crops, Vegetables</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Expert Contact KVK -->
+    <section>
+        <div class="section-title">
+            <h2>Contact Agricultural Experts (KVK Centers)</h2>
+            <p>Krishi Vigyan Kendra scientists provide free advisory to farmers</p>
+            <div class="bar"></div>
+        </div>
+        <div class="expert-grid">
+            <div class="expert-card">
+                <h4>KVK Khordha (OUAT)</h4>
+                <p>District: Khordha<br>Contact: 0674-2397970<br>Email: kvk.khordha@ouat.ac.in<br>Specialization: Paddy, Vegetables, Integrated Farming</p>
+            </div>
+            <div class="expert-card">
+                <h4>KVK Bargarh</h4>
+                <p>District: Bargarh<br>Contact: 06646-232456<br>Email: kvk.bargarh@gmail.com<br>Specialization: Rice, Pulses, Oilseeds</p>
+            </div>
+            <div class="expert-card">
+                <h4>KVK Koraput (MSSRF)</h4>
+                <p>District: Koraput<br>Contact: 06852-251045<br>Email: kvk.koraput@mssrf.org<br>Specialization: Turmeric, Ginger, Tribal Farming Systems</p>
+            </div>
+            <div class="expert-card">
+                <h4>KVK Mayurbhanj</h4>
+                <p>District: Mayurbhanj<br>Contact: 06792-256389<br>Email: kvk.mayurbhanj@gmail.com<br>Specialization: Oilseeds, Lac, Forest Produce</p>
+            </div>
+            <div class="expert-card">
+                <h4>KVK Ganjam (AICRP)</h4>
+                <p>District: Ganjam<br>Contact: 0680-2305612<br>Email: kvk.ganjam@ouat.ac.in<br>Specialization: Sugarcane, Cashew, Groundnut</p>
+            </div>
+            <div class="expert-card">
+                <h4>KVK Sambalpur</h4>
+                <p>District: Sambalpur<br>Contact: 0663-2541789<br>Email: kvk.sambalpur@gmail.com<br>Specialization: Cotton, Maize, Horticulture</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Krushi Odisha</h4>
+                <p>Department of Agriculture & Farmers' Empowerment, Government of Odisha.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi">Home</a></li>
+                    <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                    <li><a routerLink="/samples/krushi-schemes">Government Schemes</a></li>
+                    <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                    <li><a routerLink="/samples/krushi-weather">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi-services">Farmer Registration</a></li>
+                    <li><a routerLink="/samples/krushi-services">Soil Health Card</a></li>
+                    <li><a routerLink="/samples/krushi-contact">Helpline</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Kisan Helpline: 1800-180-1551</li>
+                    <li><a routerLink="/samples/krushi-contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Department of Agriculture & Farmers' Empowerment, Government of Odisha. Designed & Developed by DigiOdisha Solutions.
+            <br><a routerLink="/" style="color:rgba(255,255,255,0.5);font-size:0.78rem;">Back to Portfolio</a>
+        </div>
+    </footer>
+
+

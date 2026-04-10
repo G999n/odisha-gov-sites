@@ -1,0 +1,122 @@
+<div class="gov-bar">
+        <div class="gov-bar-left"><span>Government of Odisha | Department of Health &amp; Family Welfare</span></div>
+        <div class="gov-bar-right">
+            <a href="#main" class="skip-link">Skip to Content</a>
+            <a href="#">Screen Reader</a>
+            <div class="font-controls">
+                <button onclick="document.body.style.fontSize='14px'">A-</button>
+                <button onclick="document.body.style.fontSize='16px'">A</button>
+                <button onclick="document.body.style.fontSize='18px'">A+</button>
+            </div>
+            <span class="lang-switch"><a href="#">English</a> | <a href="#">&#2835;&#2852;&#2879;&#2822;</a></span>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">SO</div>
+                <div class="nav-title"><h1>Swasthya Odisha</h1><p>Department of Health &amp; Family Welfare</p></div>
+            </div>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/health">Home</a></li>
+                <li><a routerLink="/samples/health-hospitals" class="active">Hospitals</a></li>
+                <li><a routerLink="/samples/health-beds">Bed Availability</a></li>
+                <li><a routerLink="/samples/health-ambulance">Ambulance</a></li>
+                <li><a routerLink="/samples/health-schemes">Schemes</a></li>
+                <li><a routerLink="/samples/health-programs">Health Programs</a></li>
+                <li><a routerLink="/samples/health-contact">Contact &amp; Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-hero" id="main">
+        <h2>Hospital Directory</h2>
+        <p>Find government hospitals, medical colleges, CHCs, and PHCs across all 30 districts of Odisha</p>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+        <div class="filter-group">
+            <label>District</label>
+            <select><option>All Districts</option><option>Cuttack</option><option>Khordha</option><option>Ganjam</option><option>Sambalpur</option><option>Puri</option><option>Balasore</option><option>Koraput</option><option>Mayurbhanj</option><option>Sundargarh</option><option>Kalahandi</option></select>
+        </div>
+        <div class="filter-group">
+            <label>Hospital Type</label>
+            <select><option>All Types</option><option>Medical College</option><option>District Hospital</option><option>CHC</option><option>PHC</option></select>
+        </div>
+        <div class="filter-group">
+            <label>Specialty</label>
+            <select><option>All Specialties</option><option>General</option><option>Cardiology</option><option>Orthopaedics</option><option>Paediatrics</option><option>Gynaecology</option><option>ENT</option></select>
+        </div>
+        <div class="filter-group">
+            <label>Search</label>
+            <input type="text" placeholder="Hospital name...">
+        </div>
+        <button class="filter-btn">Search</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-row">
+        <div class="stat-card"><h3>7</h3><p>Medical Colleges</p></div>
+        <div class="stat-card"><h3>35</h3><p>District Hospitals</p></div>
+        <div class="stat-card"><h3>377</h3><p>Community Health Centres</p></div>
+        <div class="stat-card"><h3>1,288</h3><p>Primary Health Centres</p></div>
+    </div>
+
+    <!-- Hospital Table -->
+    <section style="padding-top:0;">
+        <div class="table-wrap overflow-x">
+            <table>
+                <thead>
+                    <tr><th>#</th><th>Hospital Name</th><th>Type</th><th>District</th><th>Beds</th><th>Specialties</th><th>Phone</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td><strong>SCB Medical College &amp; Hospital</strong></td><td><span class="type-badge badge-mc">Medical College</span></td><td>Cuttack</td><td>1,930</td><td>Multi-specialty, Trauma, Cardiology</td><td>0671-2414080</td><td class="status-active">Active</td></tr>
+                    <tr><td>2</td><td><strong>AIIMS Bhubaneswar</strong></td><td><span class="type-badge badge-mc">Medical College</span></td><td>Khordha</td><td>960</td><td>Super-specialty, Oncology, Neuro</td><td>0674-2476001</td><td class="status-active">Active</td></tr>
+                    <tr><td>3</td><td><strong>Capital Hospital</strong></td><td><span class="type-badge badge-dh">District Hospital</span></td><td>Khordha</td><td>640</td><td>General, Emergency, Paediatrics</td><td>0674-2390983</td><td class="status-active">Active</td></tr>
+                    <tr><td>4</td><td><strong>MKCG Medical College</strong></td><td><span class="type-badge badge-mc">Medical College</span></td><td>Ganjam</td><td>1,100</td><td>Multi-specialty, Burns</td><td>0680-2292615</td><td class="status-active">Active</td></tr>
+                    <tr><td>5</td><td><strong>VSS Medical College (VIMSAR)</strong></td><td><span class="type-badge badge-mc">Medical College</span></td><td>Sambalpur</td><td>1,050</td><td>Multi-specialty, Ortho</td><td>0663-2432225</td><td class="status-active">Active</td></tr>
+                    <tr><td>6</td><td><strong>PRM Medical College (PRMMCH)</strong></td><td><span class="type-badge badge-mc">Medical College</span></td><td>Mayurbhanj</td><td>580</td><td>General, Surgery, Gynaecology</td><td>06792-256214</td><td class="status-active">Active</td></tr>
+                    <tr><td>7</td><td><strong>District Hospital Puri</strong></td><td><span class="type-badge badge-dh">District Hospital</span></td><td>Puri</td><td>350</td><td>General, Paediatrics, Gynaecology</td><td>06752-222107</td><td class="status-active">Active</td></tr>
+                    <tr><td>8</td><td><strong>District Hospital Balasore</strong></td><td><span class="type-badge badge-dh">District Hospital</span></td><td>Balasore</td><td>300</td><td>General, Surgery, ENT</td><td>06782-262102</td><td class="status-active">Active</td></tr>
+                    <tr><td>9</td><td><strong>District Hospital Sambalpur</strong></td><td><span class="type-badge badge-dh">District Hospital</span></td><td>Sambalpur</td><td>280</td><td>General, Ortho, Ophthalmology</td><td>0663-2520147</td><td class="status-active">Active</td></tr>
+                    <tr><td>10</td><td><strong>District Hospital Koraput</strong></td><td><span class="type-badge badge-dh">District Hospital</span></td><td>Koraput</td><td>220</td><td>General, Paediatrics</td><td>06852-250236</td><td class="status-active">Active</td></tr>
+                    <tr><td>11</td><td><strong>CHC Nimapara</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Puri</td><td>30</td><td>General, Maternity</td><td>06758-222038</td><td class="status-active">Active</td></tr>
+                    <tr><td>12</td><td><strong>CHC Jatni</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Khordha</td><td>30</td><td>General, Maternity</td><td>0674-2490128</td><td class="status-active">Active</td></tr>
+                    <tr><td>13</td><td><strong>CHC Bhanjanagar</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Ganjam</td><td>30</td><td>General, Emergency</td><td>06821-240213</td><td class="status-active">Active</td></tr>
+                    <tr><td>14</td><td><strong>CHC Rairakhol</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Sambalpur</td><td>30</td><td>General, Maternity</td><td>06641-270123</td><td class="status-active">Active</td></tr>
+                    <tr><td>15</td><td><strong>CHC Jeypore</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Koraput</td><td>50</td><td>General, Surgery</td><td>06854-230114</td><td class="status-active">Active</td></tr>
+                    <tr><td>16</td><td><strong>CHC Baliguda</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Kandhamal</td><td>30</td><td>General, Maternity</td><td>06846-242015</td><td class="status-active">Active</td></tr>
+                    <tr><td>17</td><td><strong>CHC Anandapur</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Keonjhar</td><td>30</td><td>General</td><td>06766-240127</td><td class="status-active">Active</td></tr>
+                    <tr><td>18</td><td><strong>CHC Bonai</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Sundargarh</td><td>30</td><td>General, Emergency</td><td>06622-281028</td><td class="status-active">Active</td></tr>
+                    <tr><td>19</td><td><strong>CHC Udala</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Mayurbhanj</td><td>30</td><td>General, Maternity</td><td>06795-271015</td><td class="status-active">Active</td></tr>
+                    <tr><td>20</td><td><strong>CHC Dharmagarh</strong></td><td><span class="type-badge badge-chc">CHC</span></td><td>Kalahandi</td><td>30</td><td>General</td><td>06672-232019</td><td class="status-active">Active</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Infrastructure -->
+    <section class="infra-bg">
+        <div class="section-title">
+            <h2>Health Infrastructure at a Glance</h2>
+            <p>Odisha's public health infrastructure</p>
+            <div class="bar"></div>
+        </div>
+        <div class="infra-grid">
+            <div class="infra-card"><h3>1,707+</h3><p>Total Health Facilities</p></div>
+            <div class="infra-card"><h3>45,230</h3><p>Hospital Beds</p></div>
+            <div class="infra-card"><h3>8,450</h3><p>Doctors (Govt.)</p></div>
+            <div class="infra-card"><h3>18,200</h3><p>Nurses &amp; Paramedics</p></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <div><h4>Swasthya Odisha</h4><p>Department of Health &amp; Family Welfare, Government of Odisha.</p></div>
+            <div><h4>Quick Links</h4><ul><li><a routerLink="/samples/health">Home</a></li><li><a routerLink="/samples/health-hospitals">Hospitals</a></li><li><a routerLink="/samples/health-beds">Bed Availability</a></li><li><a routerLink="/samples/health-schemes">Schemes</a></li></ul></div>
+            <div><h4>Contact</h4><ul><li>Directorate of Health Services</li><li>Bhubaneswar, Odisha - 751001</li><li>health.odisha@nic.in</li></ul></div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 Department of Health &amp; Family Welfare, Government of Odisha. Designed &amp; Developed by DigiOdisha Solutions.</div>
+    </footer>

@@ -1,0 +1,333 @@
+<div class="gov-bar">
+        <span>Government of Odisha | Department of Agriculture & Farmers' Empowerment</span>
+        <div class="gov-bar-right">
+            <button onclick="document.body.style.fontSize='1.1em'">A+</button>
+            <button onclick="document.body.style.fontSize='1em'">A</button>
+            <button onclick="document.body.style.fontSize='0.9em'">A-</button>
+            <button onclick="document.body.style.filter=document.body.style.filter?'':'grayscale(1) contrast(1.2)'">High Contrast</button>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">KO</div>
+                <div class="nav-brand-text">
+                    <h1>Krushi Odisha</h1>
+                    <p>Department of Agriculture & Farmers' Empowerment</p>
+                </div>
+            </div>
+            <button class="mobile-menu" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">&#9776;</button>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/krushi">Home</a></li>
+                <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                <li><a routerLink="/samples/krushi-schemes">Schemes</a></li>
+                <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                <li><a routerLink="/samples/krushi-weather" class="active">Weather</a></li>
+                <li><a routerLink="/samples/krushi-services">Farmer Services</a></li>
+                <li><a routerLink="/samples/krushi-contact">Contact & Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h2>Weather & Agricultural Forecast</h2>
+        <p>IMD-based weather information and agro-meteorological advisory for Odisha farmers</p>
+    </div>
+
+    <!-- Current Weather -->
+    <section>
+        <div class="current-weather">
+            <div class="location">Bhubaneswar, Odisha &mdash; 04 April 2026, 10:30 AM IST</div>
+            <div class="temp">34&deg;C</div>
+            <div class="condition">Partly Cloudy</div>
+            <div class="weather-details">
+                <div class="detail">
+                    <div class="detail-val">72%</div>
+                    <div class="detail-label">Humidity</div>
+                </div>
+                <div class="detail">
+                    <div class="detail-val">14 km/h</div>
+                    <div class="detail-label">Wind (SSE)</div>
+                </div>
+                <div class="detail">
+                    <div class="detail-val">0.0 mm</div>
+                    <div class="detail-label">Rainfall Today</div>
+                </div>
+                <div class="detail">
+                    <div class="detail-val">6 km</div>
+                    <div class="detail-label">Visibility</div>
+                </div>
+                <div class="detail">
+                    <div class="detail-val">38&deg;C</div>
+                    <div class="detail-label">Feels Like</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7-Day Forecast -->
+        <div class="section-title">
+            <h2>7-Day Forecast &mdash; Bhubaneswar</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="container" style="overflow-x: auto;">
+            <table class="forecast-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Condition</th>
+                        <th>Min (&deg;C)</th>
+                        <th>Max (&deg;C)</th>
+                        <th>Rainfall (mm)</th>
+                        <th>Wind (km/h)</th>
+                        <th>Agricultural Advisory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>04 Apr (Sat)</td><td>Partly Cloudy</td><td>26</td><td>36</td><td>0</td><td>14 SSE</td><td>Good day for harvesting and drying operations</td></tr>
+                    <tr><td>05 Apr (Sun)</td><td>Mostly Cloudy</td><td>27</td><td>35</td><td>2</td><td>16 SE</td><td>Light drizzle possible; cover dried produce</td></tr>
+                    <tr><td>06 Apr (Mon)</td><td>Thunderstorms</td><td>25</td><td>33</td><td>18</td><td>22 SE</td><td>Avoid spraying pesticides; postpone harvesting</td></tr>
+                    <tr><td>07 Apr (Tue)</td><td>Heavy Rain</td><td>24</td><td>31</td><td>35</td><td>28 SSE</td><td>Ensure drainage in low-lying fields; protect stored grain</td></tr>
+                    <tr><td>08 Apr (Wed)</td><td>Moderate Rain</td><td>24</td><td>30</td><td>22</td><td>20 S</td><td>Check bunds and field channels; no field operations</td></tr>
+                    <tr><td>09 Apr (Thu)</td><td>Partly Cloudy</td><td>25</td><td>33</td><td>5</td><td>12 SW</td><td>Resume field operations after noon; spray fungicides if needed</td></tr>
+                    <tr><td>10 Apr (Fri)</td><td>Mostly Sunny</td><td>26</td><td>36</td><td>0</td><td>10 W</td><td>Good for sowing summer crops; utilize soil moisture</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- District Weather -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>District-wise Weather</h2>
+            <p>Current conditions across major agricultural districts</p>
+            <div class="bar"></div>
+        </div>
+        <div class="district-grid">
+            <div class="district-weather">
+                <h3>Bhubaneswar (Khordha)</h3>
+                <div class="temp-row">
+                    <div class="temp-big">34&deg;C</div>
+                    <div style="text-align:right;"><p>Partly Cloudy</p><p style="font-size:0.82rem;">Min: 26&deg;C | Max: 36&deg;C</p></div>
+                </div>
+                <div class="detail-row">
+                    <span class="mini-detail">Humidity: <strong>72%</strong></span>
+                    <span class="mini-detail">Wind: <strong>14 km/h SSE</strong></span>
+                    <span class="mini-detail">Rain: <strong>0 mm</strong></span>
+                </div>
+            </div>
+            <div class="district-weather">
+                <h3>Sambalpur</h3>
+                <div class="temp-row">
+                    <div class="temp-big">38&deg;C</div>
+                    <div style="text-align:right;"><p>Hot & Sunny</p><p style="font-size:0.82rem;">Min: 28&deg;C | Max: 40&deg;C</p></div>
+                </div>
+                <div class="detail-row">
+                    <span class="mini-detail">Humidity: <strong>45%</strong></span>
+                    <span class="mini-detail">Wind: <strong>8 km/h W</strong></span>
+                    <span class="mini-detail">Rain: <strong>0 mm</strong></span>
+                </div>
+            </div>
+            <div class="district-weather">
+                <h3>Balasore</h3>
+                <div class="temp-row">
+                    <div class="temp-big">33&deg;C</div>
+                    <div style="text-align:right;"><p>Cloudy</p><p style="font-size:0.82rem;">Min: 25&deg;C | Max: 34&deg;C</p></div>
+                </div>
+                <div class="detail-row">
+                    <span class="mini-detail">Humidity: <strong>78%</strong></span>
+                    <span class="mini-detail">Wind: <strong>18 km/h SE</strong></span>
+                    <span class="mini-detail">Rain: <strong>3 mm</strong></span>
+                </div>
+            </div>
+            <div class="district-weather">
+                <h3>Koraput</h3>
+                <div class="temp-row">
+                    <div class="temp-big">30&deg;C</div>
+                    <div style="text-align:right;"><p>Pleasant</p><p style="font-size:0.82rem;">Min: 20&deg;C | Max: 31&deg;C</p></div>
+                </div>
+                <div class="detail-row">
+                    <span class="mini-detail">Humidity: <strong>65%</strong></span>
+                    <span class="mini-detail">Wind: <strong>10 km/h SW</strong></span>
+                    <span class="mini-detail">Rain: <strong>0 mm</strong></span>
+                </div>
+            </div>
+            <div class="district-weather">
+                <h3>Berhampur (Ganjam)</h3>
+                <div class="temp-row">
+                    <div class="temp-big">35&deg;C</div>
+                    <div style="text-align:right;"><p>Hazy Sun</p><p style="font-size:0.82rem;">Min: 27&deg;C | Max: 37&deg;C</p></div>
+                </div>
+                <div class="detail-row">
+                    <span class="mini-detail">Humidity: <strong>68%</strong></span>
+                    <span class="mini-detail">Wind: <strong>12 km/h S</strong></span>
+                    <span class="mini-detail">Rain: <strong>0 mm</strong></span>
+                </div>
+            </div>
+            <div class="district-weather">
+                <h3>Rourkela (Sundargarh)</h3>
+                <div class="temp-row">
+                    <div class="temp-big">39&deg;C</div>
+                    <div style="text-align:right;"><p>Very Hot</p><p style="font-size:0.82rem;">Min: 27&deg;C | Max: 42&deg;C</p></div>
+                </div>
+                <div class="detail-row">
+                    <span class="mini-detail">Humidity: <strong>38%</strong></span>
+                    <span class="mini-detail">Wind: <strong>6 km/h NW</strong></span>
+                    <span class="mini-detail">Rain: <strong>0 mm</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rainfall Data -->
+    <section>
+        <div class="section-title">
+            <h2>Rainfall Summary &mdash; Odisha</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="rainfall-box">
+            <h3 style="text-align:center; color:var(--primary); margin-bottom: 4px;">Season: January - April 2026 (Rabi/Pre-Monsoon)</h3>
+            <div class="rainfall-grid">
+                <div class="rainfall-item">
+                    <h3>48.2 mm</h3>
+                    <p>Actual Rainfall (Season Total)</p>
+                </div>
+                <div class="rainfall-item">
+                    <h3>52.8 mm</h3>
+                    <p>Normal Rainfall</p>
+                </div>
+                <div class="rainfall-item">
+                    <h3 class="deviation-negative">-8.7%</h3>
+                    <p>Deviation from Normal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agricultural Weather Advisory -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>Agricultural Weather Advisory (IMD-GKMS)</h2>
+            <p>Gramin Krishi Mausam Sewa advisory for Odisha</p>
+            <div class="bar"></div>
+        </div>
+        <div class="advisory-grid">
+            <div class="advisory-card">
+                <h4>General Advisory</h4>
+                <p>Heavy rainfall warning for coastal districts (5-8 April). Farmers should complete harvesting of standing Rabi crops before 5th April. Postpone sowing of summer crops until after rain spell.</p>
+            </div>
+            <div class="advisory-card">
+                <h4>Paddy / Rice</h4>
+                <p>Complete harvesting and threshing immediately in coastal areas. Move harvested grain to covered storage. In western Odisha, utilize current dry weather for grain drying to 14% moisture.</p>
+            </div>
+            <div class="advisory-card">
+                <h4>Vegetables</h4>
+                <p>Ensure proper drainage in vegetable fields before predicted rain. Apply preventive fungicide (Copper oxychloride) in tomato and brinjal. Harvest mature vegetables before rain.</p>
+            </div>
+            <div class="advisory-card">
+                <h4>Sugarcane</h4>
+                <p>Utilize expected rainfall for earthing up operations immediately after rain. Delay nitrogen application until rain stops. Check for waterlogging in low-lying fields.</p>
+            </div>
+            <div class="advisory-card">
+                <h4>Horticulture</h4>
+                <p>Mango: Apply Borax spray before predicted rain for better fruit retention. Cashew: Complete nut collection before rain. Protect newly grafted plants from strong wind.</p>
+            </div>
+            <div class="advisory-card">
+                <h4>Livestock Advisory</h4>
+                <p>Provide shelter to livestock during thunderstorms. Ensure vaccination of cattle against FMD before monsoon. Store adequate dry fodder for rainy days. Ensure drainage in cattle sheds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monsoon & Drought -->
+    <section>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Monsoon Tracker 2026</h3>
+                <p><strong>Status:</strong> <span class="status-normal">Pre-Monsoon Phase</span></p>
+                <p><strong>Expected Onset:</strong> South-West Monsoon likely to reach Odisha by June 10-15, 2026 (IMD forecast)</p>
+                <p><strong>Forecast:</strong> IMD predicts normal to above-normal monsoon rainfall for Odisha in 2026 (96-104% of LPA)</p>
+                <ul>
+                    <li>El Nino-Southern Oscillation (ENSO): Neutral conditions</li>
+                    <li>Indian Ocean Dipole (IOD): Mildly positive, favorable for monsoon</li>
+                    <li>Pre-monsoon showers expected in April (Nor'westers)</li>
+                    <li>Farmers advised to complete land preparation by end of May</li>
+                </ul>
+            </div>
+            <div class="info-card">
+                <h3>Drought Monitoring Status</h3>
+                <p><strong>Overall Status:</strong> <span class="status-watch">Watch (Western Odisha)</span></p>
+                <p><strong>Rainfall Deficiency:</strong> Western districts showing 12-18% deficit in pre-monsoon rainfall</p>
+                <ul>
+                    <li><strong>Normal:</strong> Coastal Odisha (Cuttack, Puri, Balasore, Kendrapara)</li>
+                    <li><strong>Watch:</strong> Sambalpur, Bargarh, Bolangir (moderate deficit)</li>
+                    <li><strong>Normal:</strong> Southern Odisha (Koraput, Ganjam, Rayagada)</li>
+                    <li>Groundwater levels adequate for irrigation in most districts</li>
+                    <li>Reservoir storage at 42% capacity (adequate for current needs)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather-based Crop Advisory -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>Weather-based Crop Advisory</h2>
+            <p>What to do based on the upcoming weather pattern</p>
+            <div class="bar"></div>
+        </div>
+        <div class="advisory-grid">
+            <div class="advisory-card">
+                <h4>Before Rain (4-5 April)</h4>
+                <p>Complete all harvesting operations. Dry and store grain properly. Cover hay stacks and harvested produce. Apply pesticide/fungicide sprays today (4th) as rain expected from 6th. Repair field bunds and drainage channels.</p>
+            </div>
+            <div class="advisory-card">
+                <h4>During Rain (6-8 April)</h4>
+                <p>Do not spray any chemicals during rain. Ensure drainage in vegetable and sugarcane fields. Do not allow water stagnation in fruit orchards. Keep pumping sets ready for waterlogged areas. Avoid entering fields during thunderstorms.</p>
+            </div>
+            <div class="advisory-card">
+                <h4>After Rain (9-10 April)</h4>
+                <p>Spray fungicides within 24 hours after rain in disease-prone areas. Utilize soil moisture for summer crop sowing (moong, sunflower). Apply top dressing in standing crops. Start land preparation for Zaid season vegetables.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Krushi Odisha</h4>
+                <p>Department of Agriculture & Farmers' Empowerment, Government of Odisha.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi">Home</a></li>
+                    <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                    <li><a routerLink="/samples/krushi-schemes">Government Schemes</a></li>
+                    <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                    <li><a routerLink="/samples/krushi-weather">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi-services">Farmer Registration</a></li>
+                    <li><a routerLink="/samples/krushi-services">Soil Health Card</a></li>
+                    <li><a routerLink="/samples/krushi-contact">Helpline</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Kisan Helpline: 1800-180-1551</li>
+                    <li><a routerLink="/samples/krushi-contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Department of Agriculture & Farmers' Empowerment, Government of Odisha. Designed & Developed by DigiOdisha Solutions.
+            <br><a routerLink="/" style="color:rgba(255,255,255,0.5);font-size:0.78rem;">Back to Portfolio</a>
+        </div>
+    </footer>
+
+

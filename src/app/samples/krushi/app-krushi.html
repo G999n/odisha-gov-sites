@@ -1,0 +1,245 @@
+<!-- Gov Header Bar -->
+    <div class="gov-bar">
+        <div class="gov-bar-left">
+            <span>Government of Odisha | Department of Agriculture & Farmers' Empowerment</span>
+        </div>
+        <div class="gov-bar-right">
+            <button onclick="document.body.style.fontSize='1.1em'">A+</button>
+            <button onclick="document.body.style.fontSize='1em'">A</button>
+            <button onclick="document.body.style.fontSize='0.9em'">A-</button>
+            <button onclick="document.body.style.filter=document.body.style.filter?'':'grayscale(1) contrast(1.2)'">High Contrast</button>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">KO</div>
+                <div class="nav-brand-text">
+                    <h1>Krushi Odisha</h1>
+                    <p>Department of Agriculture & Farmers' Empowerment</p>
+                </div>
+            </div>
+            <button class="mobile-menu" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">&#9776;</button>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/krushi" class="active">Home</a></li>
+                <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                <li><a routerLink="/samples/krushi-schemes">Schemes</a></li>
+                <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                <li><a routerLink="/samples/krushi-weather">Weather</a></li>
+                <li><a routerLink="/samples/krushi-services">Farmer Services</a></li>
+                <li><a routerLink="/samples/krushi-contact">Contact & Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Season Banner -->
+    <div class="season-banner">
+        Current Agricultural Season: <span>Rabi 2025-26</span> | Sowing period for Mustard, Groundnut, Vegetables is underway
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h2>Empowering <span class="gold">45 Lakh Farmers</span> of Odisha</h2>
+        <p>Your one-stop portal for crop advisory, government schemes, mandi prices, weather forecasts, and agricultural services across all 30 districts.</p>
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <h3>45,00,000+</h3>
+                <p>Farmers Registered</p>
+            </div>
+            <div class="hero-stat">
+                <h3>52,78,000</h3>
+                <p>KALIA Beneficiaries</p>
+            </div>
+            <div class="hero-stat">
+                <h3>36 Lakh Ha</h3>
+                <p>Crop Insurance Coverage</p>
+            </div>
+            <div class="hero-stat">
+                <h3>30</h3>
+                <p>Districts Covered</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access -->
+    <section>
+        <div class="section-title">
+            <h2>Quick Access Services</h2>
+            <p>Access key agricultural services with one click</p>
+            <div class="bar"></div>
+        </div>
+        <div class="quick-grid">
+            <a class="quick-card" routerLink="/samples/krushi-schemes">
+                <div class="quick-icon">&#128176;</div>
+                <h4>KALIA Status Check</h4>
+                <p>Check your KALIA Yojana payment status</p>
+            </a>
+            <a class="quick-card" routerLink="/samples/krushi-advisory">
+                <div class="quick-icon">&#127807;</div>
+                <h4>Crop Advisory</h4>
+                <p>Season-wise crop guidance</p>
+            </a>
+            <a class="quick-card" routerLink="/samples/krushi-mandi">
+                <div class="quick-icon">&#128200;</div>
+                <h4>Mandi Prices Today</h4>
+                <p>Latest commodity prices</p>
+            </a>
+            <a class="quick-card" routerLink="/samples/krushi-weather">
+                <div class="quick-icon">&#9925;</div>
+                <h4>Weather Forecast</h4>
+                <p>7-day agricultural weather</p>
+            </a>
+            <a class="quick-card" routerLink="/samples/krushi-services">
+                <div class="quick-icon">&#127793;</div>
+                <h4>Soil Health Card</h4>
+                <p>View or apply for your SHC</p>
+            </a>
+            <a class="quick-card" routerLink="/samples/krushi-schemes">
+                <div class="quick-icon">&#128221;</div>
+                <h4>Apply for Subsidy</h4>
+                <p>Farm equipment & input subsidy</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Mandi Ticker -->
+    <div class="ticker-section">
+        <div class="ticker-wrap">
+            <div class="ticker-label">MANDI PRICES TODAY</div>
+            <div class="ticker-items">
+                <span>Rice (1509) : Rs 2,850/Qtl <span class="ticker-up">&#9650; 3.2%</span></span>
+                <span>Paddy : Rs 2,183/Qtl <span class="ticker-up">&#9650; 1.5%</span></span>
+                <span>Groundnut : Rs 5,720/Qtl <span class="ticker-down">&#9660; 0.8%</span></span>
+                <span>Turmeric : Rs 12,400/Qtl <span class="ticker-up">&#9650; 5.1%</span></span>
+                <span>Black Gram : Rs 6,890/Qtl <span class="ticker-down">&#9660; 1.2%</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Latest News -->
+    <section style="background: var(--bg);">
+        <div class="section-title">
+            <h2>Latest News & Advisories</h2>
+            <p>Stay updated with the latest agricultural information</p>
+            <div class="bar"></div>
+        </div>
+        <div class="news-list">
+            <div class="news-item alert">
+                <div class="news-date">03 Apr 2026</div>
+                <div>
+                    <h4>Pest Alert: Brown Plant Hopper reported in Cuttack & Puri districts</h4>
+                    <p>Farmers are advised to monitor paddy fields and apply recommended insecticides. Contact nearest KVK for guidance.</p>
+                </div>
+            </div>
+            <div class="news-item warning">
+                <div class="news-date">02 Apr 2026</div>
+                <div>
+                    <h4>KALIA Yojana 2026 Application Deadline Extended to April 30</h4>
+                    <p>Eligible small and marginal farmers can apply online or through CSC centers. Last date: 30th April 2026.</p>
+                </div>
+            </div>
+            <div class="news-item warning">
+                <div class="news-date">01 Apr 2026</div>
+                <div>
+                    <h4>IMD Weather Warning: Heavy rainfall expected in coastal Odisha (5-7 April)</h4>
+                    <p>Farmers in Balasore, Bhadrak, Kendrapara, and Jagatsinghpur districts should take protective measures for standing crops.</p>
+                </div>
+            </div>
+            <div class="news-item">
+                <div class="news-date">30 Mar 2026</div>
+                <div>
+                    <h4>PM-KISAN 17th Installment Released for Odisha Beneficiaries</h4>
+                    <p>Rs 2,000 credited to 38.5 lakh farmer accounts in Odisha. Check your status on PM-KISAN portal.</p>
+                </div>
+            </div>
+            <div class="news-item">
+                <div class="news-date">28 Mar 2026</div>
+                <div>
+                    <h4>Rabi Crop Procurement to Begin from April 15 at All District Mandis</h4>
+                    <p>MSP procurement centers will be operational across all 30 districts. Register online for token-based selling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Active Schemes -->
+    <section>
+        <div class="section-title">
+            <h2>Active Government Schemes</h2>
+            <p>Key schemes benefiting Odisha farmers</p>
+            <div class="bar"></div>
+        </div>
+        <div class="schemes-grid">
+            <div class="scheme-card">
+                <h3>KALIA Yojana</h3>
+                <p>Krushak Assistance for Livelihood and Income Augmentation. Financial assistance to small, marginal farmers and landless agricultural labourers.</p>
+                <div class="amount">Rs 25,000 / year</div>
+                <a routerLink="/samples/krushi-schemes" class="btn">Check Status</a>
+            </div>
+            <div class="scheme-card">
+                <h3>PM-KISAN Samman Nidhi</h3>
+                <p>Direct income support of Rs 6,000 per year in three equal installments to all land-holding farmer families.</p>
+                <div class="amount">Rs 6,000 / year</div>
+                <a routerLink="/samples/krushi-schemes" class="btn">Apply Online</a>
+            </div>
+            <div class="scheme-card">
+                <h3>PMFBY Crop Insurance</h3>
+                <p>Pradhan Mantri Fasal Bima Yojana provides comprehensive crop insurance against natural calamities, pests, and diseases.</p>
+                <div class="amount">Low Premium (2%)</div>
+                <a routerLink="/samples/krushi-schemes" class="btn">Enroll Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Helpline -->
+    <div class="helpline">
+        <h2>Kisan Call Center &mdash; 24x7 Toll Free</h2>
+        <div class="phone">1800-180-1551</div>
+        <p>Get expert advice on crop management, weather, schemes, and market prices in Odia, Hindi, and English</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Krushi Odisha</h4>
+                <p>Department of Agriculture & Farmers' Empowerment, Government of Odisha. Empowering farmers through technology, advisory, and financial support.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi">Home</a></li>
+                    <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                    <li><a routerLink="/samples/krushi-schemes">Government Schemes</a></li>
+                    <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                    <li><a routerLink="/samples/krushi-weather">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi-services">Farmer Registration</a></li>
+                    <li><a routerLink="/samples/krushi-services">Soil Health Card</a></li>
+                    <li><a routerLink="/samples/krushi-services">Farm Equipment Rental</a></li>
+                    <li><a routerLink="/samples/krushi-contact">Helpline</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Directorate of Agriculture</li>
+                    <li>Bhubaneswar, Odisha 751001</li>
+                    <li>Kisan Helpline: 1800-180-1551</li>
+                    <li><a routerLink="/samples/krushi-contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Department of Agriculture & Farmers' Empowerment, Government of Odisha. Designed & Developed by DigiOdisha Solutions.
+            <br><a routerLink="/" style="color:rgba(255,255,255,0.5);font-size:0.78rem;">Back to Portfolio</a>
+        </div>
+    </footer>
+
+

@@ -1,0 +1,360 @@
+<!-- Gov Top -->
+    <div class="gov-top">
+        <span>Government of Odisha | Chief Minister's Grievance Cell</span>
+        <div class="a11y">
+            <a href="#">Skip to Content</a>
+            <a href="#">Screen Reader</a>
+            <button>A-</button><button>A</button><button>A+</button>
+            <a href="#">English</a> |
+            <a href="#">&#x0B13;&#x0B21;&#x0B3C;&#x0B3F;&#x0B06;</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="header-inner">
+            <div class="brand">
+                <div class="emblem">JS</div>
+                <div class="brand-text">
+                    <h1>Jan Sunani</h1>
+                    <p>Public Grievance Redressal Portal &mdash; Government of Odisha</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a routerLink="/samples/grievance" fragment="file" class="btn btn-primary">File Grievance</a>
+                <a routerLink="/samples/grievance" class="btn btn-outline">Login / Register</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="main-nav">
+        <div class="nav-inner">
+            <a routerLink="/samples/grievance" class="active">Home</a>
+            <a routerLink="/samples/grievance" fragment="file">File Grievance</a>
+            <a routerLink="/samples/grievance-track">Track Status</a>
+            <a routerLink="/samples/grievance-departments">Department Wise</a>
+            <a routerLink="/samples/grievance-stats">Statistics</a>
+            <a routerLink="/samples/grievance-faq">FAQ</a>
+            <a routerLink="/samples/grievance-contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h2>Your Voice <span class="light">Matters</span></h2>
+        <p>File and track grievances with the Government of Odisha. Every complaint is monitored for timely resolution with full transparency.</p>
+        <div class="track-bar">
+            <input type="text" placeholder="Enter your Grievance ID (e.g. OD-GRV-2026-00145)">
+            <button>Track</button>
+        </div>
+    </section>
+
+    <!-- Live Stats -->
+    <div class="stats-row">
+        <div class="stat-box stat-total">
+            <h3>1,24,567</h3>
+            <p>Total Grievances Filed</p>
+        </div>
+        <div class="stat-box stat-resolved">
+            <h3>1,08,932</h3>
+            <p>Resolved</p>
+        </div>
+        <div class="stat-box stat-pending">
+            <h3>12,418</h3>
+            <p>In Progress</p>
+        </div>
+        <div class="stat-box stat-rate">
+            <h3>87.4%</h3>
+            <p>Resolution Rate</p>
+        </div>
+    </div>
+
+    <!-- How it Works -->
+    <section class="how-section">
+        <div class="section-header">
+            <h2>How It Works</h2>
+            <p>Simple 4-step process for grievance redressal</p>
+        </div>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h4>Register & Login</h4>
+                <p>Create an account using Aadhaar or mobile number OTP</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h4>File Grievance</h4>
+                <p>Select department, describe the issue, and attach documents</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h4>Track Progress</h4>
+                <p>Get real-time SMS/email updates on your grievance status</p>
+            </div>
+            <div class="step">
+                <div class="step-num">4</div>
+                <h4>Resolution</h4>
+                <p>Receive resolution report and rate the service quality</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- File Grievance Form -->
+    <section class="form-section" id="file">
+        <div class="section-header">
+            <h2>File a Grievance</h2>
+            <p>Provide details below. All fields marked with * are mandatory.</p>
+        </div>
+        <div class="form-card">
+            <div class="form-header">
+                <h3>Grievance Registration Form</h3>
+                <p>Your identity will be kept confidential as per government policy</p>
+            </div>
+            <div class="form-body">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Full Name <span class="req">*</span></label>
+                        <input type="text" placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label>Mobile Number <span class="req">*</span></label>
+                        <input type="tel" placeholder="10-digit mobile number">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>District <span class="req">*</span></label>
+                        <select>
+                            <option value="">Select District</option>
+                            <option>Angul</option>
+                            <option>Balasore</option>
+                            <option>Bhadrak</option>
+                            <option>Cuttack</option>
+                            <option>Ganjam</option>
+                            <option>Khurda</option>
+                            <option>Mayurbhanj</option>
+                            <option>Puri</option>
+                            <option>Sambalpur</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Department <span class="req">*</span></label>
+                        <select>
+                            <option value="">Select Department</option>
+                            <option>Revenue & Disaster Management</option>
+                            <option>Public Works (Roads)</option>
+                            <option>Water Supply & Sanitation</option>
+                            <option>Health & Family Welfare</option>
+                            <option>Education</option>
+                            <option>Police</option>
+                            <option>Food & Civil Supplies</option>
+                            <option>Agriculture</option>
+                            <option>Labour & ESI</option>
+                            <option>Urban Development</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Grievance Category <span class="req">*</span></label>
+                        <select>
+                            <option value="">Select Category</option>
+                            <option>Delay in Service Delivery</option>
+                            <option>Corruption / Bribery</option>
+                            <option>Infrastructure Issue</option>
+                            <option>Scheme Benefit Not Received</option>
+                            <option>Staff Misconduct</option>
+                            <option>Water / Electricity Issue</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group full">
+                        <label>Grievance Subject <span class="req">*</span></label>
+                        <input type="text" placeholder="Brief subject of your grievance">
+                    </div>
+                    <div class="form-group full">
+                        <label>Detailed Description <span class="req">*</span></label>
+                        <textarea placeholder="Describe the issue in detail. Include dates, locations, and any reference numbers..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Attach Document (if any)</label>
+                        <input type="file" style="padding: 8px;">
+                    </div>
+                    <div class="form-group">
+                        <label>Aadhaar Number (Optional)</label>
+                        <input type="text" placeholder="For identity verification">
+                    </div>
+                </div>
+            </div>
+            <div class="form-actions">
+                <span class="form-note">By submitting, you agree to the terms. False complaints may attract action under IPC.</span>
+                <button class="btn-submit">Submit Grievance</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Grievances Table -->
+    <section class="table-section">
+        <div class="section-header">
+            <h2>Recent Grievances &mdash; Public Tracker</h2>
+            <p>Transparency dashboard showing latest filed grievances and their status</p>
+        </div>
+        <div class="table-card">
+            <div class="table-header">
+                <h3>Latest Grievances</h3>
+                <a href="#">Export CSV &darr;</a>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Subject</th>
+                        <th>Department</th>
+                        <th>District</th>
+                        <th>Filed On</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>OD-2026-14523</td>
+                        <td>Road pothole near Saheed Nagar, BBSR</td>
+                        <td>Public Works</td>
+                        <td>Khurda</td>
+                        <td>02 Apr 2026</td>
+                        <td><span class="status status-progress">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td>OD-2026-14518</td>
+                        <td>Ration card not updated after address change</td>
+                        <td>Food & Civil Supplies</td>
+                        <td>Cuttack</td>
+                        <td>01 Apr 2026</td>
+                        <td><span class="status status-pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>OD-2026-14502</td>
+                        <td>KALIA scheme amount not credited</td>
+                        <td>Agriculture</td>
+                        <td>Puri</td>
+                        <td>30 Mar 2026</td>
+                        <td><span class="status status-resolved">Resolved</span></td>
+                    </tr>
+                    <tr>
+                        <td>OD-2026-14498</td>
+                        <td>Drinking water supply disrupted for 5 days</td>
+                        <td>Water Supply</td>
+                        <td>Ganjam</td>
+                        <td>29 Mar 2026</td>
+                        <td><span class="status status-resolved">Resolved</span></td>
+                    </tr>
+                    <tr>
+                        <td>OD-2026-14487</td>
+                        <td>Delay in issuing caste certificate</td>
+                        <td>Revenue</td>
+                        <td>Mayurbhanj</td>
+                        <td>28 Mar 2026</td>
+                        <td><span class="status status-escalated">Escalated</span></td>
+                    </tr>
+                    <tr>
+                        <td>OD-2026-14475</td>
+                        <td>School mid-day meal quality complaint</td>
+                        <td>Education</td>
+                        <td>Sambalpur</td>
+                        <td>27 Mar 2026</td>
+                        <td><span class="status status-progress">In Progress</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Department Wise Performance -->
+    <section class="dept-section">
+        <div class="section-header">
+            <h2>Department-Wise Resolution</h2>
+            <p>Resolution performance across key departments</p>
+        </div>
+        <div class="dept-grid">
+            <div class="dept-card">
+                <h4>Revenue & DM</h4>
+                <div class="dept-bar"><div class="dept-bar-fill fill-green" style="width:92%"></div></div>
+                <div class="dept-stats"><span>92% resolved</span><span>4,230 total</span></div>
+            </div>
+            <div class="dept-card">
+                <h4>Public Works</h4>
+                <div class="dept-bar"><div class="dept-bar-fill fill-blue" style="width:78%"></div></div>
+                <div class="dept-stats"><span>78% resolved</span><span>3,845 total</span></div>
+            </div>
+            <div class="dept-card">
+                <h4>Health & FW</h4>
+                <div class="dept-bar"><div class="dept-bar-fill fill-green" style="width:89%"></div></div>
+                <div class="dept-stats"><span>89% resolved</span><span>2,156 total</span></div>
+            </div>
+            <div class="dept-card">
+                <h4>Water Supply</h4>
+                <div class="dept-bar"><div class="dept-bar-fill fill-orange" style="width:71%"></div></div>
+                <div class="dept-stats"><span>71% resolved</span><span>1,923 total</span></div>
+            </div>
+            <div class="dept-card">
+                <h4>Education</h4>
+                <div class="dept-bar"><div class="dept-bar-fill fill-green" style="width:85%"></div></div>
+                <div class="dept-stats"><span>85% resolved</span><span>1,645 total</span></div>
+            </div>
+            <div class="dept-card">
+                <h4>Food & CS</h4>
+                <div class="dept-bar"><div class="dept-bar-fill fill-blue" style="width:81%"></div></div>
+                <div class="dept-stats"><span>81% resolved</span><span>1,412 total</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>Jan Sunani</h4>
+                <p>Public Grievance Redressal Portal, Government of Odisha. Empowering citizens to voice their concerns and ensuring accountability in governance.</p>
+                <br>
+                <p style="font-size: 0.8rem;">Designed & Developed by DigiOdisha Solutions</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/grievance" fragment="file">File Grievance</a></li>
+                    <li><a routerLink="/samples/grievance-track">Track Status</a></li>
+                    <li><a routerLink="/samples/grievance-departments">Department Wise</a></li>
+                    <li><a routerLink="/samples/grievance-stats">Statistics</a></li>
+                    <li><a routerLink="/samples/grievance-faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Related Portals</h4>
+                <ul>
+                    <li><a href="#">CPGRAMS</a></li>
+                    <li><a href="#">CM Dashboard</a></li>
+                    <li><a href="#">Odisha One</a></li>
+                    <li><a href="#">RTI Portal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Helpline</h4>
+                <ul>
+                    <li>Toll Free: 1800-345-0012</li>
+                    <li>WhatsApp: +91 67XX XXXXXX</li>
+                    <li><a href="mailto:grievance@odisha.gov.in">grievance@odisha.gov.in</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 CM Grievance Cell, Govt. of Odisha.</span>
+            <span>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms</a> |
+                <a href="#">Sitemap</a> |
+                <a href="#">RTI</a>
+            </span>
+        </div>
+    </footer>
+

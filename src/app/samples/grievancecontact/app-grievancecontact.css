@@ -1,0 +1,171 @@
+:host {
+            --primary: #7b2d26;
+            --primary-dark: #5a1f1a;
+            --accent: #c53030;
+            --blue: #2b6cb0;
+            --green: #276749;
+            --bg: #faf5f5;
+            --text: #2d3748;
+            --text-light: #718096;
+            --white: #fff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); background: #fafafa; }
+
+        .gov-top { background: #1a365d; color: white; font-size: 0.78rem; padding: 6px 24px; display: flex; justify-content: space-between; align-items: center; }
+        .gov-top a { color: rgba(255,255,255,0.8); text-decoration: none; margin-left: 10px; }
+        .a11y button { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; padding: 2px 8px; margin-left: 3px; cursor: pointer; border-radius: 3px; font-size: 0.78rem; }
+
+        .header { background: white; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .header-inner { max-width: 1200px; margin: auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; }
+        .brand { display: flex; align-items: center; gap: 14px; }
+        .emblem { width: 54px; height: 54px; background: linear-gradient(135deg, var(--primary), var(--accent)); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 800; font-size: 0.9rem; }
+        .brand-text h1 { font-size: 1.35rem; color: var(--primary); }
+        .brand-text p { font-size: 0.82rem; color: var(--text-light); }
+        .header-actions { display: flex; gap: 12px; }
+        .btn { padding: 10px 22px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.9rem; cursor: pointer; border: none; transition: all 0.2s; }
+        .btn-primary { background: var(--accent); color: white; }
+        .btn-primary:hover { background: var(--primary-dark); }
+        .btn-outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
+        .btn-outline:hover { background: var(--accent); color: white; }
+
+        .main-nav { background: var(--primary); }
+        .nav-inner { max-width: 1200px; margin: auto; display: flex; }
+        .main-nav a { color: white; text-decoration: none; padding: 13px 20px; font-size: 0.88rem; font-weight: 500; transition: background 0.2s; }
+        .main-nav a:hover, .main-nav a.active { background: rgba(255,255,255,0.15); }
+
+        .page-hero { background: linear-gradient(135deg, var(--primary-dark) 0%, var(--accent) 100%); color: white; padding: 50px 24px; text-align: center; }
+        .page-hero h2 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
+        .page-hero p { font-size: 1.05rem; opacity: 0.9; max-width: 600px; margin: 0 auto; }
+
+        /* Helpline Cards */
+        .helpline-section { padding: 40px 24px; background: white; }
+        .helpline-grid {
+            max-width: 900px; margin: auto;
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+        }
+        .helpline-card {
+            background: var(--bg); border-radius: 14px; padding: 28px 20px;
+            text-align: center; transition: transform 0.2s;
+        }
+        .helpline-card:hover { transform: translateY(-3px); }
+        .hl-icon {
+            width: 56px; height: 56px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 14px; font-size: 1.5rem; color: white;
+        }
+        .hl-phone { background: var(--green); }
+        .hl-whatsapp { background: #25d366; }
+        .hl-email { background: var(--blue); }
+        .helpline-card h4 { font-size: 0.9rem; color: var(--text-light); margin-bottom: 6px; }
+        .helpline-card .hl-value { font-size: 1.15rem; font-weight: 700; color: var(--primary); }
+        .helpline-card .hl-note { font-size: 0.78rem; color: var(--text-light); margin-top: 6px; }
+
+        /* Contact Form + Map Grid */
+        .contact-section { padding: 50px 24px; }
+        .contact-grid {
+            max-width: 1000px; margin: auto;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 30px;
+        }
+        .form-card {
+            background: white; border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06); overflow: hidden;
+        }
+        .form-header { background: var(--primary); color: white; padding: 20px 24px; }
+        .form-header h3 { font-size: 1.1rem; }
+        .form-header p { font-size: 0.82rem; opacity: 0.85; }
+        .form-body { padding: 24px; }
+        .form-group { margin-bottom: 16px; }
+        .form-group label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.88rem; }
+        .form-group label .req { color: var(--accent); }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%; padding: 11px 14px; border: 1.5px solid #e2e8f0;
+            border-radius: 6px; font-size: 0.92rem; outline: none; transition: border 0.2s; font-family: inherit;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus { border-color: var(--accent); }
+        .form-group textarea { resize: vertical; min-height: 100px; }
+        .btn-submit {
+            background: var(--accent); color: white; padding: 12px 36px; border: none;
+            border-radius: 6px; font-weight: 700; font-size: 0.95rem; cursor: pointer; width: 100%;
+        }
+        .btn-submit:hover { background: var(--primary-dark); }
+
+        /* Map Placeholder + Address */
+        .map-card {
+            background: white; border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06); overflow: hidden;
+            display: flex; flex-direction: column;
+        }
+        .map-placeholder {
+            background: #e2e8f0; height: 220px;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--text-light); font-size: 0.92rem;
+        }
+        .address-body { padding: 24px; flex: 1; }
+        .address-body h4 { color: var(--primary); margin-bottom: 10px; font-size: 1rem; }
+        .address-body p { font-size: 0.9rem; line-height: 1.7; color: var(--text-light); margin-bottom: 12px; }
+        .address-body .visit-hours {
+            background: #f7fafc; border-radius: 8px; padding: 14px;
+            margin-top: 10px;
+        }
+        .visit-hours h5 { font-size: 0.88rem; color: var(--primary); margin-bottom: 6px; }
+        .visit-hours p { font-size: 0.85rem; margin-bottom: 4px; }
+
+        /* Key Contacts Table */
+        .contacts-section { padding: 50px 24px; background: var(--bg); }
+        .table-card {
+            max-width: 1000px; margin: auto; background: white;
+            border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); overflow: hidden;
+        }
+        .table-header { background: var(--primary); color: white; padding: 16px 24px; }
+        .table-header h3 { font-size: 1.05rem; }
+        table { width: 100%; border-collapse: collapse; }
+        th { background: #f7fafc; padding: 12px 16px; text-align: left; font-size: 0.82rem; color: var(--text-light); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+        td { padding: 14px 16px; font-size: 0.9rem; border-bottom: 1px solid #edf2f7; }
+
+        /* Related Portals */
+        .portals-section { padding: 50px 24px; }
+        .section-header { text-align: center; margin-bottom: 30px; }
+        .section-header h2 { font-size: 1.8rem; color: var(--primary); margin-bottom: 8px; }
+        .section-header p { color: var(--text-light); }
+        .portals-grid {
+            max-width: 900px; margin: auto;
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+        }
+        .portal-card {
+            background: white; border-radius: 12px; padding: 24px;
+            text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            transition: transform 0.2s;
+        }
+        .portal-card:hover { transform: translateY(-3px); }
+        .portal-card h4 { color: var(--primary); margin-bottom: 8px; font-size: 1rem; }
+        .portal-card p { font-size: 0.85rem; color: var(--text-light); margin-bottom: 12px; }
+        .portal-link {
+            display: inline-block; color: var(--accent); font-weight: 600;
+            font-size: 0.88rem; text-decoration: none;
+        }
+        .portal-link:hover { text-decoration: underline; }
+
+        footer { background: #2d1512; color: rgba(255,255,255,0.7); padding: 40px 24px 20px; }
+        .footer-grid { max-width: 1100px; margin: auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px; }
+        footer h4 { color: white; margin-bottom: 12px; font-size: 0.92rem; }
+        footer ul { list-style: none; }
+        footer li { font-size: 0.85rem; line-height: 2; }
+        footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+        footer a:hover { color: white; }
+        .footer-bottom { max-width: 1100px; margin: 24px auto 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; font-size: 0.8rem; flex-wrap: wrap; gap: 8px; }
+
+        @media (max-width: 768px) {
+            .page-hero h2 { font-size: 1.5rem; }
+            .main-nav { overflow-x: auto; }
+            .header-inner { flex-wrap: wrap; gap: 12px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .helpline-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .portals-grid { grid-template-columns: 1fr; }
+            table { font-size: 0.82rem; }
+        }
+

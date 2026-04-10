@@ -1,0 +1,316 @@
+<div class="gov-bar">
+        <span>Government of Odisha | Department of Agriculture & Farmers' Empowerment</span>
+        <div class="gov-bar-right">
+            <button onclick="document.body.style.fontSize='1.1em'">A+</button>
+            <button onclick="document.body.style.fontSize='1em'">A</button>
+            <button onclick="document.body.style.fontSize='0.9em'">A-</button>
+            <button onclick="document.body.style.filter=document.body.style.filter?'':'grayscale(1) contrast(1.2)'">High Contrast</button>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">KO</div>
+                <div class="nav-brand-text">
+                    <h1>Krushi Odisha</h1>
+                    <p>Department of Agriculture & Farmers' Empowerment</p>
+                </div>
+            </div>
+            <button class="mobile-menu" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">&#9776;</button>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/krushi">Home</a></li>
+                <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                <li><a routerLink="/samples/krushi-schemes">Schemes</a></li>
+                <li><a routerLink="/samples/krushi-mandi" class="active">Mandi Prices</a></li>
+                <li><a routerLink="/samples/krushi-weather">Weather</a></li>
+                <li><a routerLink="/samples/krushi-services">Farmer Services</a></li>
+                <li><a routerLink="/samples/krushi-contact">Contact & Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h2>Mandi Prices &mdash; Today</h2>
+        <p>Real-time commodity prices from regulated agricultural markets (mandis) across Odisha</p>
+    </div>
+
+    <!-- Filters -->
+    <section style="padding-bottom: 20px;">
+        <div class="filters">
+            <div class="filter-group">
+                <label>Date</label>
+                <input type="date" value="2026-04-04">
+            </div>
+            <div class="filter-group">
+                <label>District</label>
+                <select>
+                    <option>All Districts</option>
+                    <option>Bargarh</option>
+                    <option>Sambalpur</option>
+                    <option>Bolangir</option>
+                    <option>Cuttack</option>
+                    <option>Koraput</option>
+                    <option>Ganjam</option>
+                    <option>Khordha</option>
+                    <option>Mayurbhanj</option>
+                    <option>Puri</option>
+                    <option>Balasore</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Commodity</label>
+                <select>
+                    <option>All Commodities</option>
+                    <option>Paddy</option>
+                    <option>Rice</option>
+                    <option>Groundnut</option>
+                    <option>Turmeric</option>
+                    <option>Black Gram</option>
+                    <option>Green Gram</option>
+                    <option>Mustard</option>
+                    <option>Potato</option>
+                    <option>Onion</option>
+                    <option>Tomato</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Mandi</label>
+                <select>
+                    <option>All Mandis</option>
+                    <option>Bargarh</option>
+                    <option>Sambalpur</option>
+                    <option>Bolangir</option>
+                    <option>Cuttack</option>
+                    <option>Koraput</option>
+                </select>
+            </div>
+            <button class="filter-btn">Search</button>
+        </div>
+
+        <!-- Price Table -->
+        <div class="container" style="overflow-x: auto;">
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th>Commodity</th>
+                        <th>Variety</th>
+                        <th>Mandi</th>
+                        <th>Min Price (Rs/Qtl)</th>
+                        <th>Max Price (Rs/Qtl)</th>
+                        <th>Modal Price (Rs/Qtl)</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Paddy</td><td>Swarna (MTU-7029)</td><td>Bargarh</td><td>2,100</td><td>2,250</td><td class="price-up">2,183</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Paddy</td><td>Pooja</td><td>Sambalpur</td><td>2,050</td><td>2,200</td><td>2,140</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Paddy</td><td>Lalat</td><td>Cuttack</td><td>2,080</td><td>2,210</td><td>2,160</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Rice</td><td>1509 Basmati</td><td>Cuttack</td><td>2,750</td><td>2,950</td><td class="price-up">2,850</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Rice</td><td>Sona Masuri</td><td>Bolangir</td><td>3,100</td><td>3,350</td><td>3,220</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Groundnut</td><td>Bold (Runner)</td><td>Ganjam</td><td>5,500</td><td>5,900</td><td class="price-down">5,720</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Turmeric</td><td>Lakadong</td><td>Koraput</td><td>11,800</td><td>13,000</td><td class="price-up">12,400</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Black Gram</td><td>T-9</td><td>Bolangir</td><td>6,600</td><td>7,100</td><td class="price-down">6,890</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Green Gram</td><td>Moong (Whole)</td><td>Bargarh</td><td>7,200</td><td>7,800</td><td>7,500</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Mustard</td><td>Yellow (Rai)</td><td>Mayurbhanj</td><td>5,100</td><td>5,450</td><td>5,280</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Potato</td><td>Kufri Jyoti</td><td>Cuttack</td><td>1,200</td><td>1,500</td><td>1,350</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Onion</td><td>Red (Local)</td><td>Bargarh</td><td>1,800</td><td>2,200</td><td class="price-up">2,050</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Tomato</td><td>Hybrid</td><td>Khordha</td><td>800</td><td>1,200</td><td class="price-down">980</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Brinjal</td><td>Long (Local)</td><td>Sambalpur</td><td>600</td><td>900</td><td>780</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Coconut</td><td>Medium Size</td><td>Ganjam</td><td>8,500</td><td>9,200</td><td>8,850</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Jute</td><td>TD-5</td><td>Balasore</td><td>4,800</td><td>5,200</td><td>5,050</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Sugarcane</td><td>Co-0238</td><td>Ganjam</td><td>315</td><td>340</td><td>328</td><td>04-Apr-2026</td></tr>
+                    <tr><td>Maize</td><td>Yellow (Dent)</td><td>Koraput</td><td>1,900</td><td>2,150</td><td>2,040</td><td>04-Apr-2026</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Price Trends -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>Price Trends This Week</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="trend-grid">
+            <div class="trend-card">
+                <h4>Paddy (Swarna)</h4>
+                <p class="trend-val price-up">+3.2% this week</p>
+                <p>Prices rising due to increased procurement by FCI and state agencies. Average modal price Rs 2,183/Qtl across mandis.</p>
+            </div>
+            <div class="trend-card">
+                <h4>Turmeric</h4>
+                <p class="trend-val price-up">+5.1% this week</p>
+                <p>Strong demand from traders and exporters. Koraput turmeric fetching premium due to high curcumin content. Harvest season peak.</p>
+            </div>
+            <div class="trend-card">
+                <h4>Groundnut</h4>
+                <p class="trend-val price-down">-0.8% this week</p>
+                <p>Slight correction after last week's rally. New arrivals increasing in Ganjam mandis. Oil mills maintaining steady buying.</p>
+            </div>
+            <div class="trend-card">
+                <h4>Tomato</h4>
+                <p class="trend-val price-down">-12.5% this week</p>
+                <p>Prices crashed due to glut in supply from Khordha and Cuttack. Farmers advised to stagger harvesting and explore cold storage.</p>
+            </div>
+            <div class="trend-card">
+                <h4>Onion</h4>
+                <p class="trend-val price-up">+8.3% this week</p>
+                <p>Rabi onion harvest delayed due to unseasonal rain. Prices firming up. Stored onion fetching Rs 2,050/Qtl modal price.</p>
+            </div>
+            <div class="trend-card">
+                <h4>Black Gram</h4>
+                <p class="trend-val price-down">-1.2% this week</p>
+                <p>Import pressure from Myanmar dampening prices. MSP at Rs 6,950/Qtl. Government procurement yet to commence in full.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Mandis -->
+    <section>
+        <div class="section-title">
+            <h2>Top Agricultural Mandis in Odisha</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="mandi-grid">
+            <div class="mandi-card">
+                <h4>Bargarh Mandi</h4>
+                <p>Largest rice mandi in Odisha. Key commodities: Paddy, Rice, Green Gram, Mustard. Daily arrivals: 800+ quintals.</p>
+            </div>
+            <div class="mandi-card">
+                <h4>Sambalpur Mandi</h4>
+                <p>Major western Odisha market. Key commodities: Paddy, Vegetables, Cotton, Maize. Daily arrivals: 600+ quintals.</p>
+            </div>
+            <div class="mandi-card">
+                <h4>Bolangir Mandi</h4>
+                <p>Important pulse market. Key commodities: Black Gram, Rice, Paddy, Turmeric. Daily arrivals: 450+ quintals.</p>
+            </div>
+            <div class="mandi-card">
+                <h4>Cuttack Mandi</h4>
+                <p>Central Odisha hub. Key commodities: Rice, Vegetables, Potato, Onion, Fruits. Daily arrivals: 700+ quintals.</p>
+            </div>
+            <div class="mandi-card">
+                <h4>Koraput Mandi</h4>
+                <p>Tribal belt specialty. Key commodities: Turmeric, Ginger, Coffee, Black Pepper, Millets. Daily arrivals: 300+ quintals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MSP Table -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>MSP (Minimum Support Price) 2025-26</h2>
+            <p>Government of India declared MSP for major crops</p>
+            <div class="bar"></div>
+        </div>
+        <div class="container" style="overflow-x: auto;">
+            <table class="msp-table">
+                <thead>
+                    <tr>
+                        <th>Crop</th>
+                        <th>Season</th>
+                        <th>MSP 2025-26 (Rs/Qtl)</th>
+                        <th>MSP 2024-25 (Rs/Qtl)</th>
+                        <th>Increase</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Paddy (Common)</td><td>Kharif</td><td><strong>2,300</strong></td><td>2,183</td><td>+Rs 117</td></tr>
+                    <tr><td>Paddy (Grade A)</td><td>Kharif</td><td><strong>2,320</strong></td><td>2,203</td><td>+Rs 117</td></tr>
+                    <tr><td>Groundnut</td><td>Kharif</td><td><strong>6,377</strong></td><td>6,107</td><td>+Rs 270</td></tr>
+                    <tr><td>Black Gram (Urad)</td><td>Kharif</td><td><strong>6,950</strong></td><td>6,700</td><td>+Rs 250</td></tr>
+                    <tr><td>Green Gram (Moong)</td><td>Kharif</td><td><strong>8,558</strong></td><td>8,348</td><td>+Rs 210</td></tr>
+                    <tr><td>Cotton (Medium Staple)</td><td>Kharif</td><td><strong>7,121</strong></td><td>6,820</td><td>+Rs 301</td></tr>
+                    <tr><td>Maize</td><td>Kharif</td><td><strong>2,090</strong></td><td>2,000</td><td>+Rs 90</td></tr>
+                    <tr><td>Mustard</td><td>Rabi</td><td><strong>5,650</strong></td><td>5,450</td><td>+Rs 200</td></tr>
+                    <tr><td>Wheat</td><td>Rabi</td><td><strong>2,275</strong></td><td>2,125</td><td>+Rs 150</td></tr>
+                    <tr><td>Sugarcane (FRP)</td><td>-</td><td><strong>340</strong></td><td>315</td><td>+Rs 25</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Tips -->
+    <section>
+        <div class="section-title">
+            <h2>Tips for Farmers &mdash; When to Sell</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="tips-list">
+            <div class="tip-item">
+                <div class="tip-num">1</div>
+                <div>
+                    <h4>Avoid selling immediately after harvest</h4>
+                    <p>Prices are usually lowest during peak harvest. If you have storage facility, hold for 2-3 months for 10-15% better price.</p>
+                </div>
+            </div>
+            <div class="tip-item">
+                <div class="tip-num">2</div>
+                <div>
+                    <h4>Check MSP before selling to private traders</h4>
+                    <p>Never sell below MSP. Government procurement centers offer MSP. Register online for token-based selling at nearest mandi.</p>
+                </div>
+            </div>
+            <div class="tip-item">
+                <div class="tip-num">3</div>
+                <div>
+                    <h4>Use negotiable warehouse receipts</h4>
+                    <p>Store in WDRA-registered warehouses and get up to 70% loan against stored produce. Sell when prices are favorable.</p>
+                </div>
+            </div>
+            <div class="tip-item">
+                <div class="tip-num">4</div>
+                <div>
+                    <h4>Compare prices across mandis</h4>
+                    <p>Price difference between mandis can be Rs 100-500/Qtl. Check prices on this portal or Agmarknet before deciding where to sell.</p>
+                </div>
+            </div>
+            <div class="tip-item">
+                <div class="tip-num">5</div>
+                <div>
+                    <h4>Sell through FPOs for better bargaining power</h4>
+                    <p>Farmer Producer Organizations can aggregate produce and negotiate bulk deals with processors, getting 5-10% premium over mandi price.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Krushi Odisha</h4>
+                <p>Department of Agriculture & Farmers' Empowerment, Government of Odisha.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi">Home</a></li>
+                    <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                    <li><a routerLink="/samples/krushi-schemes">Government Schemes</a></li>
+                    <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                    <li><a routerLink="/samples/krushi-weather">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi-services">Farmer Registration</a></li>
+                    <li><a routerLink="/samples/krushi-services">Soil Health Card</a></li>
+                    <li><a routerLink="/samples/krushi-contact">Helpline</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Kisan Helpline: 1800-180-1551</li>
+                    <li><a routerLink="/samples/krushi-contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Department of Agriculture & Farmers' Empowerment, Government of Odisha. Designed & Developed by DigiOdisha Solutions.
+            <br><a routerLink="/" style="color:rgba(255,255,255,0.5);font-size:0.78rem;">Back to Portfolio</a>
+        </div>
+    </footer>
+
+

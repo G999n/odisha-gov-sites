@@ -1,0 +1,370 @@
+<div class="gov-bar">
+        <span>Government of Odisha | Department of Agriculture & Farmers' Empowerment</span>
+        <div class="gov-bar-right">
+            <button onclick="document.body.style.fontSize='1.1em'">A+</button>
+            <button onclick="document.body.style.fontSize='1em'">A</button>
+            <button onclick="document.body.style.fontSize='0.9em'">A-</button>
+            <button onclick="document.body.style.filter=document.body.style.filter?'':'grayscale(1) contrast(1.2)'">High Contrast</button>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">KO</div>
+                <div class="nav-brand-text">
+                    <h1>Krushi Odisha</h1>
+                    <p>Department of Agriculture & Farmers' Empowerment</p>
+                </div>
+            </div>
+            <button class="mobile-menu" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">&#9776;</button>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/krushi">Home</a></li>
+                <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                <li><a routerLink="/samples/krushi-schemes" class="active">Schemes</a></li>
+                <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                <li><a routerLink="/samples/krushi-weather">Weather</a></li>
+                <li><a routerLink="/samples/krushi-services">Farmer Services</a></li>
+                <li><a routerLink="/samples/krushi-contact">Contact & Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h2>Government Schemes for Farmers</h2>
+        <p>Comprehensive list of State and Central government schemes benefiting Odisha farmers with eligibility and application details</p>
+    </div>
+
+    <!-- Beneficiary Stats -->
+    <div class="stats-bar">
+        <div class="stats-grid">
+            <div class="stat"><h3>52.78 L</h3><p>KALIA Beneficiaries</p></div>
+            <div class="stat"><h3>38.5 L</h3><p>PM-KISAN Beneficiaries</p></div>
+            <div class="stat"><h3>28.3 L</h3><p>PMFBY Enrolled (Kharif 2025)</p></div>
+            <div class="stat"><h3>Rs 8,450 Cr</h3><p>Total Disbursement (2025-26)</p></div>
+        </div>
+    </div>
+
+    <!-- Scheme Cards -->
+    <section>
+        <div class="section-title">
+            <h2>All Schemes</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="scheme-grid">
+            <!-- 1 KALIA -->
+            <div class="scheme-card">
+                <span class="badge badge-state">State Scheme</span>
+                <h3>KALIA Yojana</h3>
+                <p>Krushak Assistance for Livelihood and Income Augmentation. Provides financial assistance to small, marginal farmers and landless agricultural labourers for cultivation, livelihood, and life insurance coverage.</p>
+                <div class="amount">Rs 25,000 / year</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>Small & marginal farmers (land up to 5 acres)</li>
+                    <li>Landless agricultural labourers</li>
+                    <li>Odisha domicile with valid Aadhaar</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>Rs 10,000/season for cultivation (Kharif + Rabi)</li>
+                    <li>Rs 12,500/year for landless household livelihood</li>
+                    <li>Rs 2 lakh life insurance cover</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply Online</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 2 PM-KISAN -->
+            <div class="scheme-card">
+                <span class="badge badge-central">Central Scheme</span>
+                <h3>PM-KISAN Samman Nidhi</h3>
+                <p>Direct income support to all land-holding farmer families across the country to supplement their financial needs for procuring various inputs.</p>
+                <div class="amount">Rs 6,000 / year</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>All land-holding farmer families</li>
+                    <li>Subject to exclusion criteria (income tax payers, govt. employees)</li>
+                    <li>Land records linked with Aadhaar</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>Rs 2,000 per installment, 3 installments/year</li>
+                    <li>Direct transfer to bank account via DBT</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply Online</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 3 PMFBY -->
+            <div class="scheme-card">
+                <span class="badge badge-central">Central Scheme</span>
+                <h3>PMFBY Crop Insurance</h3>
+                <p>Pradhan Mantri Fasal Bima Yojana provides comprehensive insurance coverage against crop loss due to natural calamities, pests, and diseases.</p>
+                <div class="amount">Premium: 2% Kharif / 1.5% Rabi</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>All farmers growing notified crops in notified areas</li>
+                    <li>Both loanee and non-loanee farmers</li>
+                    <li>Voluntary for non-loanee since Kharif 2020</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>Full sum insured coverage for crop loss</li>
+                    <li>Post-harvest loss coverage for 14 days</li>
+                    <li>Localized calamity and mid-season adversity cover</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Enroll Now</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 4 Micro Irrigation -->
+            <div class="scheme-card">
+                <span class="badge badge-central">Central Scheme</span>
+                <h3>Micro Irrigation (PMKSY-PDMC)</h3>
+                <p>Per Drop More Crop component promotes efficient water use through drip and sprinkler irrigation systems with subsidy support.</p>
+                <div class="amount">55-70% Subsidy</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>All categories of farmers with own/leased land</li>
+                    <li>Minimum 0.5 ha contiguous land for drip</li>
+                    <li>Water source available (borewell/pond/canal)</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>55% subsidy for general farmers</li>
+                    <li>70% for SC/ST and small/marginal farmers</li>
+                    <li>Covers drip, sprinkler, micro-sprinkler, rain gun</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply Online</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 5 Farm Mechanization -->
+            <div class="scheme-card">
+                <span class="badge badge-state">State Scheme</span>
+                <h3>Farm Mechanization</h3>
+                <p>Subsidy on purchase of tractors, power tillers, combine harvesters, and other farm equipment to promote mechanized farming in Odisha.</p>
+                <div class="amount">40-50% Subsidy</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>Individual farmers, SHGs, FPOs</li>
+                    <li>Tractor subsidy: minimum 2 ha land holding</li>
+                    <li>First-come-first-served basis</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>40% subsidy on tractor (up to Rs 1.25 lakh)</li>
+                    <li>50% on implements for SC/ST farmers</li>
+                    <li>Custom hiring centers with 40% capital subsidy</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply Online</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 6 Soil Health Card -->
+            <div class="scheme-card">
+                <span class="badge badge-central">Central Scheme</span>
+                <h3>Soil Health Card Scheme</h3>
+                <p>Provides soil health cards to farmers with crop-wise nutrient recommendations to improve soil fertility and productivity.</p>
+                <div class="amount">Free of Cost</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>All farmers in Odisha</li>
+                    <li>One card per land holding (valid 2 years)</li>
+                    <li>Grid-based soil sampling every 2 years</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>12 soil parameter analysis (macro + micro nutrients)</li>
+                    <li>Crop-wise fertilizer recommendation</li>
+                    <li>Reduces fertilizer cost by 15-20%</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">View Card</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 7 National Horticulture Mission -->
+            <div class="scheme-card">
+                <span class="badge badge-central">Central Scheme</span>
+                <h3>National Horticulture Mission</h3>
+                <p>Promotes holistic growth of horticulture sector through area expansion, integrated post-harvest management, and marketing support.</p>
+                <div class="amount">40-75% Subsidy</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>Individual farmers, SHGs, cooperatives</li>
+                    <li>Minimum area varies by crop (0.1 to 4 ha)</li>
+                    <li>Priority to tribal and backward areas</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>Planting material subsidy for fruit crops</li>
+                    <li>Protected cultivation (polyhouse) 50% subsidy</li>
+                    <li>Post-harvest infrastructure: cold storage, pack houses</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply Online</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 8 RKVY -->
+            <div class="scheme-card">
+                <span class="badge badge-central">Central Scheme</span>
+                <h3>Rashtriya Krishi Vikas Yojana (RKVY)</h3>
+                <p>Incentivizes states to increase public investment in agriculture by providing flexible funding for state-specific agricultural priorities.</p>
+                <div class="amount">Project-based Funding</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>State-approved project proposals</li>
+                    <li>Farmers, FPOs, agri-entrepreneurs</li>
+                    <li>Focus on innovation and agri-startups (RAFTAAR)</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>Infrastructure development in agriculture</li>
+                    <li>Agri-startup funding up to Rs 25 lakh</li>
+                    <li>Value chain development and market linkage</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply Online</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 9 Interest Subvention -->
+            <div class="scheme-card">
+                <span class="badge badge-central">Central Scheme</span>
+                <h3>Interest Subvention for Crop Loans</h3>
+                <p>Provides short-term crop loans at subsidized interest rate of 4% per annum to farmers, with additional incentive for prompt repayment.</p>
+                <div class="amount">Effective Rate: 4% p.a.</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>All farmers availing crop loan up to Rs 3 lakh</li>
+                    <li>Through banks, cooperative societies, PACS</li>
+                    <li>Prompt repayment incentive of 3%</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>2% interest subvention by Government of India</li>
+                    <li>3% additional incentive for timely repayment</li>
+                    <li>Effective interest rate: 4% (from 9% base rate)</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply via Bank</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+
+            <!-- 10 Organic Farming -->
+            <div class="scheme-card">
+                <span class="badge badge-state">State Scheme</span>
+                <h3>Organic Farming Promotion (Paramparagat Krishi)</h3>
+                <p>Promotes organic farming through cluster-based approach with certification support, training, and market linkage for organic produce.</p>
+                <div class="amount">Rs 50,000/ha (3 years)</div>
+                <h4>Eligibility</h4>
+                <ul>
+                    <li>Farmer groups in cluster of 20+ farmers</li>
+                    <li>Minimum 20 ha contiguous area per cluster</li>
+                    <li>Commitment to 3-year conversion period</li>
+                </ul>
+                <h4>Benefits</h4>
+                <ul>
+                    <li>Rs 31,000/ha for organic inputs</li>
+                    <li>Free organic certification (PGS/third party)</li>
+                    <li>Market linkage and branding support</li>
+                </ul>
+                <div class="btn-group">
+                    <a class="btn btn-primary" href="#">Apply Online</a>
+                    <a class="btn btn-outline" href="#">Check Status</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Apply -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>How to Apply for Schemes</h2>
+            <p>Simple step-by-step process to access benefits</p>
+            <div class="bar"></div>
+        </div>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-num">1</div>
+                <h4>Register on Krushak Odisha Portal</h4>
+                <p>Create your farmer profile with Aadhaar, land records, and bank details at krushak.odisha.gov.in</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">2</div>
+                <h4>Select Scheme & Check Eligibility</h4>
+                <p>Browse available schemes and verify your eligibility based on land holding, category, and district</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">3</div>
+                <h4>Submit Application Online</h4>
+                <p>Fill the application form, upload required documents (Aadhaar, land patta, bank passbook, caste certificate)</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">4</div>
+                <h4>Verification & Approval</h4>
+                <p>Block/District agriculture officer verifies application. Track status online with your application ID</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">5</div>
+                <h4>Receive Benefits via DBT</h4>
+                <p>Approved benefits transferred directly to your Aadhaar-linked bank account. SMS notification sent.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Krushi Odisha</h4>
+                <p>Department of Agriculture & Farmers' Empowerment, Government of Odisha.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi">Home</a></li>
+                    <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                    <li><a routerLink="/samples/krushi-schemes">Government Schemes</a></li>
+                    <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                    <li><a routerLink="/samples/krushi-weather">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi-services">Farmer Registration</a></li>
+                    <li><a routerLink="/samples/krushi-services">Soil Health Card</a></li>
+                    <li><a routerLink="/samples/krushi-contact">Helpline</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Kisan Helpline: 1800-180-1551</li>
+                    <li><a routerLink="/samples/krushi-contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Department of Agriculture & Farmers' Empowerment, Government of Odisha. Designed & Developed by DigiOdisha Solutions.
+            <br><a routerLink="/" style="color:rgba(255,255,255,0.5);font-size:0.78rem;">Back to Portfolio</a>
+        </div>
+    </footer>
+
+

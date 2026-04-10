@@ -1,0 +1,349 @@
+<div class="gov-bar">
+        <span>Government of Odisha | Department of Agriculture & Farmers' Empowerment</span>
+        <div class="gov-bar-right">
+            <button onclick="document.body.style.fontSize='1.1em'">A+</button>
+            <button onclick="document.body.style.fontSize='1em'">A</button>
+            <button onclick="document.body.style.fontSize='0.9em'">A-</button>
+            <button onclick="document.body.style.filter=document.body.style.filter?'':'grayscale(1) contrast(1.2)'">High Contrast</button>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-brand">
+                <div class="nav-emblem">KO</div>
+                <div class="nav-brand-text">
+                    <h1>Krushi Odisha</h1>
+                    <p>Department of Agriculture & Farmers' Empowerment</p>
+                </div>
+            </div>
+            <button class="mobile-menu" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">&#9776;</button>
+            <ul class="nav-links">
+                <li><a routerLink="/samples/krushi">Home</a></li>
+                <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                <li><a routerLink="/samples/krushi-schemes">Schemes</a></li>
+                <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                <li><a routerLink="/samples/krushi-weather">Weather</a></li>
+                <li><a routerLink="/samples/krushi-services" class="active">Farmer Services</a></li>
+                <li><a routerLink="/samples/krushi-contact">Contact & Helpline</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h2>Farmer Services</h2>
+        <p>Access all agricultural services, registrations, and resources from a single platform</p>
+    </div>
+
+    <!-- Service Cards -->
+    <section>
+        <div class="section-title">
+            <h2>Available Services</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="service-grid">
+            <!-- 1 Farmer Registration -->
+            <div class="service-card">
+                <h3><span class="icon">&#128100;</span> Farmer Registration</h3>
+                <p>Register on the Krushak Odisha portal to access all government schemes, subsidies, and services. One-time registration with Aadhaar and land records.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Aadhaar Card</li>
+                    <li>Land Patta / RoR (Record of Rights)</li>
+                    <li>Bank Passbook (Aadhaar-linked)</li>
+                    <li>Passport-size photograph</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Register Now</a>
+            </div>
+
+            <!-- 2 Soil Health Card -->
+            <div class="service-card">
+                <h3><span class="icon">&#127793;</span> Soil Health Card</h3>
+                <p>Apply for or view your Soil Health Card with 12-parameter soil analysis and crop-wise fertilizer recommendations for your farm.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Farmer Registration ID</li>
+                    <li>Land details (Plot/Khata number)</li>
+                    <li>GPS coordinates of field (optional)</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Apply / View Card</a>
+            </div>
+
+            <!-- 3 Seed Licensing -->
+            <div class="service-card">
+                <h3><span class="icon">&#127806;</span> Seed Licensing & Distribution</h3>
+                <p>Apply for seed dealer license or access information on certified seed availability and distribution points across districts.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Business registration / Trade license</li>
+                    <li>Seed testing laboratory certificate</li>
+                    <li>Godown/storage proof</li>
+                    <li>Farmer ID (for seed purchase)</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Apply for License</a>
+            </div>
+
+            <!-- 4 Fertilizer Availability -->
+            <div class="service-card">
+                <h3><span class="icon">&#129514;</span> Fertilizer Availability</h3>
+                <p>Check real-time fertilizer stock availability at district-level distribution centers. View prices and allocation status for urea, DAP, MOP, and complexes.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Farmer Registration ID</li>
+                    <li>Aadhaar Card for subsidized purchase</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Check Availability</a>
+            </div>
+
+            <!-- 5 Farm Equipment Rental -->
+            <div class="service-card">
+                <h3><span class="icon">&#128296;</span> Farm Equipment Rental</h3>
+                <p>Rent tractors, power tillers, transplanters, harvesters, and other farm equipment through Custom Hiring Centers (CHCs) at affordable rates.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Farmer Registration ID</li>
+                    <li>Land details for field size</li>
+                    <li>Mobile number for booking confirmation</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Book Equipment</a>
+            </div>
+
+            <!-- 6 Crop Insurance -->
+            <div class="service-card">
+                <h3><span class="icon">&#128737;</span> Crop Insurance Enrollment</h3>
+                <p>Enroll for PMFBY crop insurance during the notification window. Check insured crops, premium rates, and claim status for your district.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Farmer Registration ID</li>
+                    <li>Land records / Sowing certificate</li>
+                    <li>Bank account details</li>
+                    <li>Crop details and area sown</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Enroll Now</a>
+            </div>
+
+            <!-- 7 Land Record Linkage -->
+            <div class="service-card">
+                <h3><span class="icon">&#128196;</span> Land Record Linkage</h3>
+                <p>Link your Bhulekh (land records) with your farmer profile for seamless scheme enrollment, loan processing, and crop insurance.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Aadhaar Card</li>
+                    <li>RoR / Patta details (Khata, Plot, Mouza)</li>
+                    <li>Mutation records (if applicable)</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Link Records</a>
+            </div>
+
+            <!-- 8 KCC -->
+            <div class="service-card">
+                <h3><span class="icon">&#128179;</span> Kisan Credit Card (KCC)</h3>
+                <p>Apply for KCC through partner banks for crop loan at subsidized 4% interest rate. Credit limit based on land holding and cropping pattern.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Farmer Registration ID</li>
+                    <li>Land records (RoR)</li>
+                    <li>Aadhaar & PAN Card</li>
+                    <li>Passport-size photographs (2)</li>
+                    <li>Bank account details</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Apply for KCC</a>
+            </div>
+
+            <!-- 9 Organic Certification -->
+            <div class="service-card">
+                <h3><span class="icon">&#127807;</span> Organic Certification</h3>
+                <p>Apply for PGS-India or third-party organic certification for your farm. Access training, input support, and market linkage for organic produce.</p>
+                <h4>Documents Required</h4>
+                <ul>
+                    <li>Farmer Registration ID</li>
+                    <li>Land records with area details</li>
+                    <li>Crop plan and input usage history</li>
+                    <li>Group formation details (for PGS)</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Apply for Certification</a>
+            </div>
+
+            <!-- 10 Cold Storage -->
+            <div class="service-card">
+                <h3><span class="icon">&#10052;</span> Cold Storage Directory</h3>
+                <p>Find nearest cold storage facilities with real-time capacity availability. Book storage space for perishable produce like potato, onion, fruits, and vegetables.</p>
+                <h4>Information Available</h4>
+                <ul>
+                    <li>Location and capacity (MT)</li>
+                    <li>Current vacancy status</li>
+                    <li>Storage charges per MT/month</li>
+                    <li>Contact details of operator</li>
+                </ul>
+                <a class="btn btn-primary" href="#">Find Cold Storage</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- KVK Directory -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>KVK (Krishi Vigyan Kendra) Directory</h2>
+            <p>Free agricultural advisory and training for farmers</p>
+            <div class="bar"></div>
+        </div>
+        <div class="container" style="overflow-x: auto;">
+            <table class="kvk-table">
+                <thead>
+                    <tr>
+                        <th>KVK Name</th>
+                        <th>District</th>
+                        <th>Address</th>
+                        <th>Phone</th>
+                        <th>Specialization</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>KVK Khordha (OUAT)</td>
+                        <td>Khordha</td>
+                        <td>OUAT Campus, Siripur, Bhubaneswar - 751003</td>
+                        <td>0674-2397970</td>
+                        <td>Paddy, Vegetables, Integrated Farming</td>
+                    </tr>
+                    <tr>
+                        <td>KVK Bargarh</td>
+                        <td>Bargarh</td>
+                        <td>Ambapali, Bargarh - 768028</td>
+                        <td>06646-232456</td>
+                        <td>Rice, Pulses, Oilseeds, FPO Development</td>
+                    </tr>
+                    <tr>
+                        <td>KVK Koraput (MSSRF)</td>
+                        <td>Koraput</td>
+                        <td>Jeypore Road, Koraput - 764020</td>
+                        <td>06852-251045</td>
+                        <td>Turmeric, Ginger, Tribal Farming Systems</td>
+                    </tr>
+                    <tr>
+                        <td>KVK Mayurbhanj</td>
+                        <td>Mayurbhanj</td>
+                        <td>Krishi Bhawan, Baripada - 757001</td>
+                        <td>06792-256389</td>
+                        <td>Oilseeds, Lac, NTFP, Mushroom Cultivation</td>
+                    </tr>
+                    <tr>
+                        <td>KVK Ganjam (AICRP)</td>
+                        <td>Ganjam</td>
+                        <td>Berhampur University Campus, Bhanja Bihar - 760007</td>
+                        <td>0680-2305612</td>
+                        <td>Sugarcane, Cashew, Groundnut, Fisheries</td>
+                    </tr>
+                    <tr>
+                        <td>KVK Sambalpur</td>
+                        <td>Sambalpur</td>
+                        <td>Chipilima, Sambalpur - 768026</td>
+                        <td>0663-2541789</td>
+                        <td>Cotton, Maize, Horticulture, Dairy</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- FPO Section -->
+    <section>
+        <div class="section-title">
+            <h2>Farmer Producer Organizations (FPOs)</h2>
+            <p>Collective farming and marketing for better income</p>
+            <div class="bar"></div>
+        </div>
+        <div class="fpo-grid">
+            <div class="fpo-card">
+                <h4>Bargarh Rice Producers Company</h4>
+                <p><strong>District:</strong> Bargarh<br><strong>Members:</strong> 1,200 farmers<br><strong>Commodities:</strong> Paddy, Rice, Green Gram<br><strong>Turnover:</strong> Rs 4.5 Crore (2025-26)<br>Engaged in direct procurement, custom milling, and branded rice marketing.</p>
+            </div>
+            <div class="fpo-card">
+                <h4>Koraput Organic Turmeric FPO</h4>
+                <p><strong>District:</strong> Koraput<br><strong>Members:</strong> 850 tribal farmers<br><strong>Commodities:</strong> Turmeric, Ginger, Black Pepper<br><strong>Turnover:</strong> Rs 2.8 Crore (2025-26)<br>PGS-certified organic produce with direct export linkage.</p>
+            </div>
+            <div class="fpo-card">
+                <h4>Ganjam Cashew Growers Federation</h4>
+                <p><strong>District:</strong> Ganjam<br><strong>Members:</strong> 650 farmers<br><strong>Commodities:</strong> Cashew, Coconut, Groundnut<br><strong>Turnover:</strong> Rs 3.2 Crore (2025-26)<br>Processing unit with grading, roasting, and packaging facility.</p>
+            </div>
+            <div class="fpo-card">
+                <h4>Mayurbhanj Millets Producer Company</h4>
+                <p><strong>District:</strong> Mayurbhanj<br><strong>Members:</strong> 500 tribal farmers<br><strong>Commodities:</strong> Ragi, Foxtail Millet, Little Millet<br><strong>Turnover:</strong> Rs 1.5 Crore (2025-26)<br>Value-added millet products under ODOP scheme.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- APMC Contacts -->
+    <section style="background: var(--white);">
+        <div class="section-title">
+            <h2>Agricultural Market Committee Contacts</h2>
+            <p>Regulated market yards for fair price trading</p>
+            <div class="bar"></div>
+        </div>
+        <div class="apmc-grid">
+            <div class="apmc-card">
+                <h4>RMC Bargarh</h4>
+                <p>Secretary: Shri R.K. Patel<br>Phone: 06646-234567<br>Market Days: Mon, Wed, Fri</p>
+            </div>
+            <div class="apmc-card">
+                <h4>RMC Cuttack</h4>
+                <p>Secretary: Shri B.K. Das<br>Phone: 0671-2345678<br>Market Days: Daily</p>
+            </div>
+            <div class="apmc-card">
+                <h4>RMC Sambalpur</h4>
+                <p>Secretary: Shri M.N. Rao<br>Phone: 0663-2541234<br>Market Days: Tue, Thu, Sat</p>
+            </div>
+            <div class="apmc-card">
+                <h4>RMC Bolangir</h4>
+                <p>Secretary: Shri S.K. Mishra<br>Phone: 06652-232456<br>Market Days: Mon, Wed, Sat</p>
+            </div>
+            <div class="apmc-card">
+                <h4>RMC Koraput</h4>
+                <p>Secretary: Smt. L. Naik<br>Phone: 06852-250789<br>Market Days: Wed, Sat</p>
+            </div>
+            <div class="apmc-card">
+                <h4>RMC Ganjam (Berhampur)</h4>
+                <p>Secretary: Shri P.K. Panda<br>Phone: 0680-2301234<br>Market Days: Daily</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Krushi Odisha</h4>
+                <p>Department of Agriculture & Farmers' Empowerment, Government of Odisha.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi">Home</a></li>
+                    <li><a routerLink="/samples/krushi-advisory">Crop Advisory</a></li>
+                    <li><a routerLink="/samples/krushi-schemes">Government Schemes</a></li>
+                    <li><a routerLink="/samples/krushi-mandi">Mandi Prices</a></li>
+                    <li><a routerLink="/samples/krushi-weather">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul>
+                    <li><a routerLink="/samples/krushi-services">Farmer Registration</a></li>
+                    <li><a routerLink="/samples/krushi-services">Soil Health Card</a></li>
+                    <li><a routerLink="/samples/krushi-contact">Helpline</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Kisan Helpline: 1800-180-1551</li>
+                    <li><a routerLink="/samples/krushi-contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Department of Agriculture & Farmers' Empowerment, Government of Odisha. Designed & Developed by DigiOdisha Solutions.
+            <br><a routerLink="/" style="color:rgba(255,255,255,0.5);font-size:0.78rem;">Back to Portfolio</a>
+        </div>
+    </footer>
+
+
